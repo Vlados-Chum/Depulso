@@ -1,0 +1,16 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Check Circle">
+<circle id="Vector" cx="11.1667" cy="11.1667" r="9.16667" stroke="url(#paint0_linear_3793_35157)" stroke-width="1.5"/>
+<path id="Vector_2" d="M7.95703 11.625L9.79036 13.4583L14.3737 8.875" stroke="url(#paint1_linear_3793_35157)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_3793_35157" x1="0.213801" y1="16.0018" x2="11.1505" y2="-8.77176" gradientUnits="userSpaceOnUse">
+<stop stop-color="#98E705"/>
+<stop offset="0.61" stop-color="#008C00"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3793_35157" x1="7.33186" y1="12.3754" x2="9.45442" y2="5.64432" gradientUnits="userSpaceOnUse">
+<stop stop-color="#98E705"/>
+<stop offset="0.61" stop-color="#008C00"/>
+</linearGradient>
+</defs>
+</svg>

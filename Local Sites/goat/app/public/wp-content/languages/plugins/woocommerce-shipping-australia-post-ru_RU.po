@@ -1,0 +1,338 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-06-12 19:54:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: GlotPress/2.4.0-alpha\n"
+"Language: ru\n"
+"Project-Id-Version: WooCommerce - Extensions - woocommerce-shipping-australia-post\n"
+
+#: includes/class-wc-shipping-australia-post.php:656
+msgid "The Australia Post API key you entered is invalid. Please make sure you entered a valid key (%1$swhich can be obtained here%2$s) and not your WooCommerce license key. Our API key will be used instead."
+msgstr "Указанный ключ API Australia Post недействителен. Убедитесь, что вы ввели правильный ключ (%1$sкоторый можно получить здесь%2$s), а не свой лицензионный ключ WooCommerce. Вместо этого будет использоваться наш ключ API."
+
+#. translators: %s Admin link start and end
+#: includes/class-wc-shipping-australia-post-init.php:247
+msgid "Australia Post now supports shipping zones. The zone settings were added to a new Australia Post method on the \"Rest of the World\" Zone. See the zones %1$shere%2$s "
+msgstr "Australia Post теперь поддерживает зоны доставки. В новый метод Australia Post для зоны «Доставка в другие страны» были добавлены настройки. Ознакомьтесь с зонами %1$sздесь%2$s "
+
+#. translators: %s Link to WooCommerce
+#: includes/class-wc-shipping-australia-post-init.php:168
+msgid "WooCommerce Australia Post Shipping requires %s to be installed and active."
+msgstr "Для использования WooCommerce Australia Post Shipping требуется установить и активировать %s."
+
+#: includes/class-wc-shipping-australia-post-init.php:157
+msgid "Docs"
+msgstr "Документация"
+
+#: includes/class-wc-shipping-australia-post-init.php:156
+msgid "Support"
+msgstr "Поддержка"
+
+#: includes/class-wc-shipping-australia-post-init.php:155
+msgid "Settings"
+msgstr "Настройки"
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:98
+msgid "Australia Post requires that the <a href=\"%s\">base country/region</a> is set to Australia."
+msgstr "Для использования Australia Post требуется, чтобы <a href=\"%s\">страной регистрации</a> была выбрана Австралия."
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:93
+msgid "Australia Post requires that the %1$scurrency%2$s is set to Australian Dollars."
+msgstr "Для использования Australia Post требуется, чтобы %1$sвалютой%2$s был выбран австралийский доллар."
+
+#: includes/views/html-services.php:22
+msgid "Adjustment (%)"
+msgstr "Корректировка (%)"
+
+#. translators: %s is currency symbol.
+#: includes/views/html-services.php:21
+msgid "Adjustment (%s)"
+msgstr "Корректировка (%s)"
+
+#: includes/views/html-services.php:19
+msgid "Signature / Registered"
+msgstr "С подписью / Заказное"
+
+#: includes/views/html-services.php:18
+msgid "Extra Cover"
+msgstr "Дополнительная обложка"
+
+#: includes/views/html-services.php:16
+msgid "Enable"
+msgstr "Включить"
+
+#: includes/views/html-services.php:15
+msgid "Service"
+msgstr "Услуга"
+
+#: includes/views/html-services.php:10
+msgid "Services"
+msgstr "Услуги"
+
+#: includes/views/html-box-packing.php:157
+#: includes/views/html-box-packing.php:208
+msgid "Tube"
+msgstr "Тубус"
+
+#: includes/views/html-box-packing.php:156
+#: includes/views/html-box-packing.php:207
+msgid "Packet"
+msgstr "Пакет"
+
+#: includes/views/html-box-packing.php:155
+#: includes/views/html-box-packing.php:206
+msgid "Envelope"
+msgstr "Конверт"
+
+#: includes/views/html-box-packing.php:154
+#: includes/views/html-box-packing.php:205
+msgid "Box"
+msgstr "Коробка"
+
+#: includes/views/html-box-packing.php:70
+msgid "Items will be packed into these boxes depending based on item dimensions and volume. Outer dimensions will be passed to australia Post, whereas inner dimensions will be used for packing. Items not fitting into boxes will be packed individually."
+msgstr "Товары будут упакованы в коробки в зависимости от их размера и объема. Внешние размеры будут переданы Australia Post, а внутренние — использованы для упаковки. Товары, которые нельзя поместить в коробки, будут упакованы по отдельности."
+
+#: includes/views/html-box-packing.php:66
+msgid "Remove selected box(es)"
+msgstr "Удалить выбранные коробки"
+
+#: includes/views/html-box-packing.php:65
+msgid "Add Box"
+msgstr "Добавить коробку"
+
+#: includes/views/html-box-packing.php:58
+#: includes/views/html-box-packing.php:161
+msgid "Enabled"
+msgstr "Включить"
+
+#: includes/views/html-box-packing.php:57
+#: includes/views/html-box-packing.php:153
+#: includes/views/html-box-packing.php:204
+msgid "Type"
+msgstr "Тип"
+
+#: includes/views/html-box-packing.php:56
+msgid "Max Weight"
+msgstr "Максимальный вес"
+
+#: includes/views/html-box-packing.php:55
+msgid "Weight of box"
+msgstr "Вес коробки"
+
+#: includes/views/html-box-packing.php:54
+msgid "Inner Height"
+msgstr "Внутренняя высота"
+
+#: includes/views/html-box-packing.php:53
+msgid "Inner Width"
+msgstr "Внутренняя ширина"
+
+#: includes/views/html-box-packing.php:52
+msgid "Inner Length"
+msgstr "Внутренняя длина"
+
+#: includes/views/html-box-packing.php:51
+msgid "Outer Height"
+msgstr "Внешняя высота"
+
+#: includes/views/html-box-packing.php:50
+msgid "Outer Width"
+msgstr "Внешняя ширина"
+
+#: includes/views/html-box-packing.php:49
+msgid "Outer Length"
+msgstr "Внешняя длина"
+
+#: includes/views/html-box-packing.php:48
+#: includes/views/html-box-packing.php:98
+#: includes/views/html-box-packing.php:195
+#: includes/views/html-box-packing.php:210 includes/views/html-services.php:17
+msgid "Name"
+msgstr "Название рассылки"
+
+#: includes/views/html-box-packing.php:10
+msgid "Box Sizes"
+msgstr "Размеры коробки"
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1437
+#: includes/class-wc-shipping-australia-post.php:1562
+msgid "Product #%d is missing weight/dimensions. Aborting."
+msgstr "Вес/размеры товара № %d не указаны. Отмена."
+
+#. translators: %d is product ID.
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1399
+#: includes/class-wc-shipping-australia-post.php:1468
+msgid "Product %d has invalid weight/dimensions. Aborting. See <a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">the Australia Post package guidelines</a>."
+msgstr "У товара «%d» недопустимый вес/размеры. Отмена. См. <a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">руководство Australia Post по оформлению посылок</a>."
+
+#: includes/class-wc-shipping-australia-post.php:1379
+msgid "Package is too heavy. Splitting."
+msgstr "Посылка слишком тяжелая. Разделение."
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1361
+msgid "Product #%d is missing weight. Aborting."
+msgstr "Вес товара № %d не указан. Отмена."
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1355
+#: includes/class-wc-shipping-australia-post.php:1431
+#: includes/class-wc-shipping-australia-post.php:1542
+msgid "Product #%d is virtual. Skipping."
+msgstr "Товар № %d виртуальный. Переход к следующему шагу."
+
+#. translators: %d is package ID.
+#: includes/class-wc-shipping-australia-post.php:1111
+msgid "Package %d"
+msgstr "Посылка %d"
+
+#: includes/class-wc-shipping-australia-post.php:800
+msgid "from_postcode is missing. Please check your Origin Postcode."
+msgstr "Отсутствует from_postcode. Проверьте почтовый индекс отправителя."
+
+#: includes/class-wc-shipping-australia-post.php:795
+msgid "to_postcode is missing. Destination post code is missing."
+msgstr "Отсутствует to_postcode. Не указан почтовый индекс получателя."
+
+#: includes/class-wc-shipping-australia-post.php:773
+msgid "Australia Post debug mode is on - to hide these messages, turn debug mode off in the settings."
+msgstr "Режим отладки Australia Post включён. Чтобы скрыть это сообщение, отключите режим отладки в настройках."
+
+#: includes/class-wc-shipping-australia-post.php:615
+msgid "Enable debug mode to show debugging information on your cart/checkout."
+msgstr "Включите режим отладки для отображения информации об отладке в корзине или разделе оформления заказа."
+
+#: includes/class-wc-shipping-australia-post.php:612
+msgid "Enable debug mode"
+msgstr "Включить режим отладки"
+
+#: includes/class-wc-shipping-australia-post.php:611
+msgid "Debug Mode"
+msgstr "Режим отладки"
+
+#: includes/class-wc-shipping-australia-post.php:606
+msgid "Leave blank to use our API Key."
+msgstr "Отставьте пустым, чтобы использовать наш ключ API."
+
+#: includes/class-wc-shipping-australia-post.php:604
+msgid "API Key"
+msgstr "Ключ API"
+
+#: includes/class-wc-shipping-australia-post.php:601
+msgid "Your API access details are obtained from the Australia Post website. You can obtain your <a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">own key here</a>, or just use ours."
+msgstr "Ваши данные для доступа к API были получены с сайта Australia Post. Вы можете получить <a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">свой ключ здесь</a> или использовать наш."
+
+#: includes/class-wc-shipping-australia-post.php:599
+msgid "API Settings"
+msgstr "Настройки API"
+
+#: includes/class-wc-shipping-australia-post.php:589
+msgid "Offer the customer the cheapest rate only, anonymously"
+msgstr "Анонимно предложить покупателю самый дешёвый вариант"
+
+#: includes/class-wc-shipping-australia-post.php:588
+msgid "Offer the customer all returned rates"
+msgstr "Предложить покупателю все тарифы возврата"
+
+#: includes/class-wc-shipping-australia-post.php:583
+msgid "Offer Rates"
+msgstr "Курсы продажи"
+
+#: includes/class-wc-shipping-australia-post.php:578
+msgid "Disable Satchel Rates"
+msgstr "Отключить тарифы за пакеты-конверты"
+
+#: includes/class-wc-shipping-australia-post.php:577
+msgid "Prioritze Satchel Rates"
+msgstr "Приоритизировать тарифы на пакеты-конверты"
+
+#: includes/class-wc-shipping-australia-post.php:576
+msgid "Enable Satchel Rates"
+msgstr "Включить тарифы на пакеты-конверты"
+
+#: includes/class-wc-shipping-australia-post.php:573
+msgid "Satchel Rates"
+msgstr "Тарифы на пакеты-конверты"
+
+#: includes/class-wc-shipping-australia-post.php:567
+msgid "Maximum weight per package in kg."
+msgstr "Максимальный вес отправления в кг."
+
+#: includes/class-wc-shipping-australia-post.php:564
+msgid "Maximum weight (kg)"
+msgstr "Максимальный вес (кг)"
+
+#: includes/class-wc-shipping-australia-post.php:560
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr "Рекомендуется: упаковывать товары в коробки с указанием веса и размеров"
+
+#: includes/class-wc-shipping-australia-post.php:559
+msgid "Weight of all items"
+msgstr "Вес всех товаров"
+
+#: includes/class-wc-shipping-australia-post.php:558
+msgid "Default: Pack items individually"
+msgstr "По умолчанию: упаковывать товары по отдельности"
+
+#: includes/class-wc-shipping-australia-post.php:553
+msgid "Parcel Packing Method"
+msgstr "Метод упаковки посылки"
+
+#: includes/class-wc-shipping-australia-post.php:550
+msgid "The following settings determine the rates you offer your customers."
+msgstr "Следующие настройки определяют цены, которые вы предлагаете своим покупателям."
+
+#: includes/class-wc-shipping-australia-post.php:548
+msgid "Rates and Services"
+msgstr "Цены и услуги"
+
+#: includes/class-wc-shipping-australia-post.php:544
+msgid "Calculate shipping rates excluding tax (if you plan to add tax via WooCommerce's tax system). By default rates returned by the Australia Post API include tax."
+msgstr "Рассчитывайте тарифы на доставку без учета налогов (если планируете добавлять налог через систему WooCommerce). По умолчанию тарифы, возвращаемые API Australia Post, включают налоги."
+
+#: includes/class-wc-shipping-australia-post.php:542
+msgid "Calculate Rates Excluding Tax"
+msgstr "Рассчитывать тарифы без учета налогов"
+
+#: includes/class-wc-shipping-australia-post.php:541
+msgid "Tax"
+msgstr "Налог"
+
+#: includes/class-wc-shipping-australia-post.php:537
+msgid "Enter the postcode for the <strong>sender</strong>."
+msgstr "Введите индекс <strong>отправителя</strong>."
+
+#: includes/class-wc-shipping-australia-post.php:535
+msgid "Origin Postcode"
+msgstr "Индекс отправителя"
+
+#: includes/class-wc-shipping-australia-post.php:531
+msgid "This controls the title which the user sees during checkout."
+msgstr "Заголовок, который видит пользователь в процессе оформления заказа."
+
+#: includes/class-wc-shipping-australia-post.php:529
+msgid "Method Title"
+msgstr "Заголовок способа"
+
+#: includes/class-wc-shipping-australia-post.php:214
+msgid "The Australia Post extension obtains rates dynamically from the Australia Post API during cart/checkout."
+msgstr "Расширение Australia Post получает тарифы динамически через API Australia Post в корзине или при оформлении заказа."
+
+#. translators: %s is privacy page link.
+#: includes/class-wc-australia-post-privacy.php:30
+msgid "By using this extension, you may be storing personal data or sharing data with an external service. <a href=\"%s\" target=\"_blank\">Learn more about how this works, including what you may want to include in your privacy policy.</a>"
+msgstr "С помощью этого расширения можно хранить персональные данные или обмениваться ими со сторонней службой. <a href=\"%s\" target=\"_blank\">Узнайте больше о том, как они работают, в том числе о пунктах, которые необходимо включить в политику конфиденциальности.</a>"
+
+#: includes/class-wc-australia-post-privacy.php:22
+#: includes/class-wc-shipping-australia-post.php:213
+#: includes/class-wc-shipping-australia-post.php:532
+msgid "Australia Post"
+msgstr "Australia Post"

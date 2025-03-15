@@ -1,0 +1,194 @@
+// Story stiles
+
+.intro-section {
+   width: 1372px;
+   height: 520px;
+   border-radius: 16px;
+   margin: 0 auto 246px;
+   overflow: hidden;
+   position: relative;
+
+   &__img {
+      width: 1372px;
+      height: 520px;
+   }
+
+   &__img::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -33px;
+      width: 1px;
+      height: 178px;
+      background-color: #3E3E3E;
+   }
+}
+
+.story {
+   &__container {
+      width: 794px;
+      margin: 0 auto;
+   }
+
+   &__products {
+      width: 794px;
+      height: 560px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 60px;
+   }
+
+   &__pic-products {
+      width: 794px;
+      height: 560px;
+   }
+
+   &__cup {
+      width: 794px;
+      height: 497px;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 60px;
+   }
+
+   &__img-cup {
+      width: 794px;
+      height: 497px;
+   }
+
+   &__advertisment {
+      width: 794px;
+      height: 497px;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 60px;
+   }
+
+   &__img-advertisment {
+      width: 794px;
+      height: 497px;
+   }
+
+   &__award {
+      width: 794px;
+      overflow: hidden;
+      margin-bottom: 60px;
+   }
+
+   &__img-award {
+      width: 794px;
+   }
+}
+
+.intro {
+   text-align: center;
+   margin-bottom: 60px;
+
+   &__text {
+      color: #898989;
+      text-align: center;
+      font-family: "Bebas Neue Pro", sans-serif;
+      font-size: 38px;
+      line-height: 45px;
+   }
+}
+
+.logo {
+   margin-bottom: 24px;
+   text-align: center;
+   align-content: center;
+   width: 116px;
+   padding: 14px 16px;
+   border-radius: 30px;
+   border: 1px solid var(--Gradients-Linear, #3B393B);
+   background: var(--Main-Black-01, #1E1E1E);
+   
+   &__img {
+      width: 27px;
+      height: 19px;
+      margin-right: 10px;
+   }
+
+   &__year {
+      color: #CBCBCB;
+      font-family: "Bebas Neue Pro", sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      display: inline-block;
+   }
+}
+
+.text {
+
+   &__description {
+      color: #898989;
+      text-align: center;
+      font-family: "Bebas Neue Pro", sans-serif;
+      font-size: 38px;
+      line-height: 45px;
+      margin-bottom: 60px; 
+   }
+
+   &__description--founder {
+      color: #898989;
+      text-align: center;
+      font-family: "Bebas Neue Pro", sans-serif;
+      font-size: 38px;
+      line-height: 45px;
+   }
+
+   &__emphasis {
+      position: relative;
+      color: #FFF;
+      font-family: "Bebas Neue Pro", sans-serif;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 45px;
+      &--underline::before {
+         content: '';
+         width: 95%;
+         border: solid 2.2px white;
+         position: absolute;
+         bottom: -6px;
+         left: 0;
+      }
+   }
+
+   &__founders-block {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+   }
+
+      &__founders-block span {
+         line-height: 1;
+
+      }
+
+   &__goat-founders {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+   }
+
+   &__img-founder {
+      width: 51px;
+      height: 54px;
+      border-radius: 12px;
+      overflow: hidden;
+   }
+}
+
+.partners {
+   display: flex;
+   align-items: flex-start;
+   align-content: flex-start;
+   row-gap: 12px;
+   column-gap: 32px;
+   flex-wrap: wrap;
+   margin-bottom: 60px;
+
+   &__logo {
+      color: #717171;
+   }
+}

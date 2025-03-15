@@ -1,0 +1,51 @@
+// titles vars
+$h1: 64px;
+$h1Lap: 72px;
+$h1Mob: 45px;
+// =====================================================================
+$h2: 45px;
+$h2Lap: 45px;
+$h2Mob: 35px;
+// =====================================================================
+$h3: 30px;
+$h3Lap: 30px;
+$h3Mob: 30px;
+// =====================================================================
+$h4: 15px;
+$h4Lap: 15px;
+$h4Mob: 12px;
+// =====================================================================
+
+//  text vars
+$desktopFontSize: 16px;
+$laptopFontSize: 16px;
+$mobileFontSize: 14px;
+// =====================================================================
+
+// color vars
+$textColor: #CBCBCB;
+$titleColor: #FFFFFF;
+$pageBg: #121012;
+$primary: #DEFF31;
+$red: #FF3932;
+
+// =====================================================================
+
+// fonts vars
+$mainFont: "Bebas Neue Pro",sans-serif;
+$titlesFont: "Kuunari", sans-serif;
+
+// =====================================================================
+
+// container vars
+$containerPadding: 15px;
+$containerWidth: 1372px;
+$containerWidthLaptop: 1372px;
+// =====================================================================
+
+// @mixin gradientText($gradient) {
+//     background: $gradient;
+//     background-clip: text;
+//     -webkit-background-clip: text;
+//     -webkit-text-fill-color: transparent;
+// }

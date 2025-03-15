@@ -1,0 +1,157 @@
+@import 'global/vars';
+
+.gt_b14 {
+    padding-top: 46px;
+    &__title {
+        text-align: center;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 17px;
+        @media (min-width: 650px) {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        @media (min-width: 1284px) {
+          grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    .goat-product {  
+        &__text-title {
+          @media (max-width: 650px) {
+            display: none;
+          }
+        }
+        &__entries {
+          @media (max-width: 650px) {
+            display: none;
+          }
+        }
+        &__acum {
+            margin-top: 20px;
+            @media (max-width: 650px) {
+              display: none;
+            }
+            &-text {
+                font-size: 16px;
+                font-weight: 700;
+                color: #CBCBCB;
+                font-family: $mainFont;
+                @media (max-width: 768px) {
+                  font-size: 14px;
+                }
+            }
+        }
+        .range {
+            text-align: center;
+            position: relative;
+            &::before {
+                content: '';
+                height: 6px;
+                display: block;
+                position: absolute;
+                left: 0;
+                top: 45px;
+                width: 100%;
+                border-radius: 15px;
+                background-image: url(../../wp-content/themes/thegoat/assets/img/range.svg);
+            }
+          .range-input {
+            -webkit-appearance: none;
+            appearance: none; 
+            width: 100%;
+            position: relative;
+            z-index: 2;
+            cursor: pointer;
+            outline: none;
+            border-radius: 15px;
+            height: 6px;
+            background: transparent;
+          }
+          
+          .range-input::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none; 
+            height: 20px;
+            width: 20px;
+            background-color: #9C71FF;
+            border-radius: 50%;
+            border: none;
+            transition: .2s ease-in-out;
+          }
+          
+          .range-input::-moz-range-thumb {
+            height: 20px;
+            width: 20px;
+            background-color: #9C71FF;
+            border-radius: 50%;
+            border: none;
+            transition: .2s ease-in-out;
+          }
+          
+          .range-input::-webkit-slider-thumb:hover {
+            box-shadow: 0 0 0 5px rgba(156, 113, 255, .1)
+          }
+          .range-input:active::-webkit-slider-thumb {
+            box-shadow: 0 0 0 7px rgba(156, 113, 255, .2)
+          }
+          .range-input:focus::-webkit-slider-thumb {
+            box-shadow: 0 0 0 7px rgba(156, 113, 255, .2)
+          }
+          
+          .range-input::-moz-range-thumb:hover {
+            box-shadow: 0 0 0 5px rgba(156, 113, 255, .1)
+          }
+          .range-input:active::-moz-range-thumb {
+            box-shadow: 0 0 0 7px rgba(156, 113, 255, .2)
+          }
+          .range-input:focus::-moz-range-thumb {
+            box-shadow: 0 0 0 7px rgba(156, 113, 255, .2)    
+          }
+          
+          
+          .sliderticks {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 11px;
+            padding: 0 10px;
+          }
+          
+          .sliderticks span {
+            display: flex;
+            justify-content: center;
+            width: 1px;
+            height: 7px;
+            background: #3B393B;
+            transition: background .3s ease-in-out;
+            &.active {
+                background: #fff;
+            }
+          }
+          .value {
+            display: inline-block;
+            max-width: 63px;
+            width: 100%;
+            line-height: 1;
+            padding: 6px 12px;
+            border-radius: 45px;
+            background: #3B393B;
+            font-size: 14px;
+            font-weight: 700;
+            color: #CBCBCB;
+            margin: 0 auto 8px;
+            text-align: center;
+          }
+        }
+    }
+
+    &__text {
+       margin-top: 24px;
+       text-align: center; 
+       strong {
+            color: #fff;
+       }
+    }
+}

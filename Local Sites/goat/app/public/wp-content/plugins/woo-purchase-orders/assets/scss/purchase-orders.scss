@@ -1,0 +1,46 @@
+#purchase_order_details {
+
+    .inside {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+
+        .field-group {
+            width: calc(20% - (120px / 5));
+
+            &.date,
+            &.time {
+                width: calc(15% - (120px / 5));
+            }
+
+            &.price {
+                width: calc(10% - (120px / 5));
+            }
+
+            &.supplier {
+                width: calc(40% - (120px / 5));
+            }
+
+            &:last-child {
+                width: 100%;
+            }
+        }
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    input,
+    select,
+    textarea {
+        display: block;
+        width: 100%;
+    }
+
+    textarea {
+        height: 120px;
+        resize: none;
+    }
+}

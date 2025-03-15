@@ -1,0 +1,85 @@
+#goat_gallery_gallery_container ul.goat_gallery_gallery {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+}
+#goat_gallery_gallery_container > p{
+    margin-bottom: 0;
+}
+#goat_gallery_gallery_container > p a {
+    // border-color: #AD00FF;
+    // color: #AD00FF;
+    // background: #fff;
+}
+#goat_gallery_gallery_container > p a:hover{
+    // background: #AD00FF;
+    // color: #fff;
+}
+
+#goat_gallery_gallery_container ul.goat_gallery_gallery li.attachment {
+    // margin: 0 10px 10px 0;
+    cursor: move;
+    // float: left;
+    width: calc(33% - 6px);
+    position: relative;
+    padding: 0;
+}
+#goat_gallery_gallery_container ul.goat_gallery_gallery li.attachment:nth-child(3n) {
+    margin-right: 0;
+}
+#goat_gallery_gallery_container ul.goat_gallery_gallery li.attachment img,video{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#goat_gallery_gallery_container ul.goat_gallery_gallery li.attachment .delete {
+    position: absolute;
+    background: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: 5px;
+    right: 5px;
+    text-decoration: none;
+    color: #000;
+}
+
+#goat_gallery_gallery_container ul.goat_gallery_gallery .attachment-preview {
+    border: 1px solid #ddd;
+    padding: 5px;
+    position: relative;
+}
+
+#goat_gallery_gallery_container ul.goat_gallery_gallery .attachment-preview .delete {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    color: red;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+    #goat_gallery_meta_box {
+        // border-color: #AD00FF;
+    }
+    #goat_gallery_meta_box label{
+        font-weight: 700;
+        display: inline-block;
+        min-width: 150px;
+    }
+    #goat_gallery_meta_box .postbox-header{
+        // background: linear-gradient(to left, #2CD9FF -173.39%, #AD00FF 145.56%);
+        // border-color: #AD00FF;
+    }
+    #goat_gallery_meta_box .postbox-header h2 {
+        // color: #fff;
+    }
+    #goat_gallery_meta_box .handle-actions span{
+        // color: #fff;
+    }

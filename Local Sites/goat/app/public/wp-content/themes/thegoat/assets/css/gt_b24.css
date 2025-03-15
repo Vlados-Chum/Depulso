@@ -1,0 +1,32 @@
+.gt_b24__container {
+  max-width: 617px;
+  margin: 0 auto 60px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 24px;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+.gt_b24__title {
+  color: #FFF;
+  font-family: "Kuunari";
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.info__title {
+  color: #FFF;
+  font-family: "SF Pro Display";
+  font-weight: 700;
+  line-height: 1.25;
+}

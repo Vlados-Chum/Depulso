@@ -1,0 +1,212 @@
+@import 'global/vars';
+
+.gt_b19 {
+    padding-top: 40px;
+    @media (min-width: 576px) {
+        padding-top: 67px;
+    }
+
+    &__inner {
+        position: relative;
+        overflow: hidden;
+        min-height: unset;
+        padding: 28px 28px 0;
+        text-align: center;
+        padding-bottom: 50vw;
+        @media (min-width:875px) {
+            padding: 40px 0;
+          
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (min-width: 1099px) {
+            min-height: 367px;
+        }
+        border-radius: 16px;
+        border: 1.2px solid #3B393B;
+        background:  #1E1E1E;
+    }
+
+    &__decor {
+        display: block;
+        position: absolute;
+        filter: blur(70px);
+        &_1{
+            width: 398px;
+            height: 398px;
+            transform: rotate(-4.202deg);
+            border-radius: 398px;
+            bottom: -67px;
+            left: -27px;
+            background: radial-gradient(50% 50% at 50% 50%, rgba(129, 52, 254, 0.50) 18.17%, rgba(18, 16, 18, 0.00) 100%);
+            @media (min-width:875px) {
+                width: 754px;
+                height: 764px;
+                transform: rotate(48deg);
+                border-radius: 764px;
+                background: radial-gradient(50% 50% at 50% 50%, rgba(39, 103, 252, 0.50) 14.17%, rgba(18, 16, 18, 0.00) 100%);
+                left: -10%;
+                top: -2%;
+                bottom: unset;
+                
+            }
+        }
+        &_2 {
+            width: 384px;
+            height: 384px;
+            transform: rotate(-4.202deg);
+            border-radius: 384px;
+            background: radial-gradient(50% 50% at 50% 50%, rgba(39, 103, 252, 0.50) 14.17%, rgba(18, 16, 18, 0.00) 100%);
+            bottom: -109px;
+            right: -96px;
+            
+            @media (min-width:875px) {     
+                width: 781px;
+                height: 791px;
+                transform: rotate(48deg);
+                border-radius: 791px;
+                left: -19%;
+                top: -19%;
+                right: unset;
+                bottom: unset;
+                background: radial-gradient(50% 50% at 50% 50%, rgba(129, 52, 254, 0.50) 18.17%, rgba(18, 16, 18, 0.00) 100%);
+            }
+        }
+
+        &_3 {
+            width: 384px;
+            height: 384px;
+            transform: rotate(-4.202deg);
+            border-radius: 384px;
+            background: radial-gradient(50% 50% at 50% 50%, rgba(216, 3, 255, 0.50) 14.17%, rgba(18, 16, 18, 0.00) 100%);
+            right: 13px;
+            bottom: -110px;
+
+            @media (min-width:875px) {     
+                width: 711px;
+                height: 711px;
+                transform: rotate(-4.202deg);
+                border-radius: 711px;
+                background: radial-gradient(50% 50% at 50% 50%, rgba(129, 52, 254, 0.50) 18.17%, rgba(18, 16, 18, 0.00) 100%);
+                top: -161px;
+                right: -191px;
+                bottom: unset;
+            }
+        }
+        &_4 {
+            display: none;
+            @media (min-width:875px) {
+                display: block;
+            }
+            width: 687px;
+            height: 687px;
+            transform: rotate(-4.202deg);
+            border-radius: 687px;
+            background: radial-gradient(50% 50% at 50% 50%, rgba(39, 103, 252, 0.50) 14.17%, rgba(18, 16, 18, 0.00) 100%);
+            top: -60px;
+            right: -267px;
+        }
+        &_5 {
+            display: none;
+            @media (min-width:875px) {
+                display: block;
+            }
+            width: 687px;
+            height: 687px;
+            transform: rotate(-4.202deg);
+            border-radius: 687px;
+            background: radial-gradient(50% 50% at 50% 50%, rgba(216, 3, 255, 0.50) 14.17%, rgba(18, 16, 18, 0.00) 100%);
+            top: -60px;
+            right: -70px;
+        }
+        
+    }
+
+    &__content {
+        margin-left: auto;
+        margin-right: auto;
+        @media (min-width:875px) {
+            // padding-left: 50px;
+            margin-left: 0;
+            margin-right: 0;
+        }
+        max-width: 408px;
+        position: relative;
+        margin-bottom: auto;
+        margin-top: auto;
+        z-index: 2;
+    }
+
+    &__text{
+        margin-top: 12px;
+    }
+
+    &__btn {
+        margin-top: 30px;
+        @media (min-width:875px) {
+            margin-top: 22px;
+        }
+    }
+
+    &__img {
+        
+     
+
+        &_1 {
+            position: relative;
+            z-index: 3;
+            display: none;
+            @media (min-width:875px) {
+                display: block;
+                position: absolute;
+                left: 40px;
+                top: 50%;
+                transform: translateY(-50%);
+                height: 100%;
+                max-height: 220px;
+                width: auto;
+                object-fit: contain;
+            }
+            @media (min-width: 1200px) {
+                left: 110px;
+            }
+        }
+
+        &_2 {
+            position: relative;
+            z-index: 4;
+
+            display: none;
+            @media (min-width:875px) {
+                position: absolute;
+                display: block;
+                max-height: 275px;
+                width: auto;
+                right: -60px;
+                bottom: -20px;
+                transform: none !important;
+                object-fit: contain;
+            }
+            @media (min-width: 1099px) {
+                max-height: 367px;
+            }
+            @media (min-width: 1200px) {
+                right: -90px;
+            }
+        }
+        &_3 {
+            display: block;
+            position: absolute;
+            width: 115%;
+            height: auto;
+            bottom: 0;
+            left: -20px;
+            @media (min-width:875px) { 
+                display: none;
+            }
+        }
+    }
+}

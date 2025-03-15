@@ -1,0 +1,338 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-06-14 13:54:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/2.4.0-alpha\n"
+"Language: zh_TW\n"
+"Project-Id-Version: WooCommerce - Extensions - woocommerce-shipping-australia-post\n"
+
+#: includes/class-wc-shipping-australia-post.php:656
+msgid "The Australia Post API key you entered is invalid. Please make sure you entered a valid key (%1$swhich can be obtained here%2$s) and not your WooCommerce license key. Our API key will be used instead."
+msgstr "你輸入的澳洲郵政 API 金鑰無效。 請確認你輸入的是有效金鑰 (%1$s你可以在此取得金鑰%2$s)，而不是你的 WooCommerce 授權金鑰。 系統會改為使用我們的 API 金鑰。"
+
+#. translators: %s Admin link start and end
+#: includes/class-wc-shipping-australia-post-init.php:247
+msgid "Australia Post now supports shipping zones. The zone settings were added to a new Australia Post method on the \"Rest of the World\" Zone. See the zones %1$shere%2$s "
+msgstr "澳大利亞郵政現在支援多個運送區域。 全新澳大利亞郵政運送方式已新增「其他」區域的區域設定。 在%1$s此處%2$s查看區域 "
+
+#. translators: %s Link to WooCommerce
+#: includes/class-wc-shipping-australia-post-init.php:168
+msgid "WooCommerce Australia Post Shipping requires %s to be installed and active."
+msgstr "需要安裝並啟用 %s 才能使用 WooCommerce Australia Post Shipping。"
+
+#: includes/class-wc-shipping-australia-post-init.php:157
+msgid "Docs"
+msgstr "文件"
+
+#: includes/class-wc-shipping-australia-post-init.php:156
+msgid "Support"
+msgstr "支援"
+
+#: includes/class-wc-shipping-australia-post-init.php:155
+msgid "Settings"
+msgstr "設定"
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:98
+msgid "Australia Post requires that the <a href=\"%s\">base country/region</a> is set to Australia."
+msgstr "<a href=\"%s\">所在國家/地區</a>須設為澳洲才能使用澳大利亞郵政服務。"
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:93
+msgid "Australia Post requires that the %1$scurrency%2$s is set to Australian Dollars."
+msgstr "%1$s貨幣%2$s須設為澳大利亞元才能使用澳大利亞郵政服務。"
+
+#: includes/views/html-services.php:22
+msgid "Adjustment (%)"
+msgstr "調整 (%)"
+
+#. translators: %s is currency symbol.
+#: includes/views/html-services.php:21
+msgid "Adjustment (%s)"
+msgstr "調整 (%s)"
+
+#: includes/views/html-services.php:19
+msgid "Signature / Registered"
+msgstr "簽名/註冊"
+
+#: includes/views/html-services.php:18
+msgid "Extra Cover"
+msgstr "額外保險"
+
+#: includes/views/html-services.php:16
+msgid "Enable"
+msgstr "啓用"
+
+#: includes/views/html-services.php:15
+msgid "Service"
+msgstr "服務"
+
+#: includes/views/html-services.php:10
+msgid "Services"
+msgstr "服務"
+
+#: includes/views/html-box-packing.php:157
+#: includes/views/html-box-packing.php:208
+msgid "Tube"
+msgstr "捲筒"
+
+#: includes/views/html-box-packing.php:156
+#: includes/views/html-box-packing.php:207
+msgid "Packet"
+msgstr "包裹"
+
+#: includes/views/html-box-packing.php:155
+#: includes/views/html-box-packing.php:206
+msgid "Envelope"
+msgstr "信封"
+
+#: includes/views/html-box-packing.php:154
+#: includes/views/html-box-packing.php:205
+msgid "Box"
+msgstr "便利箱"
+
+#: includes/views/html-box-packing.php:70
+msgid "Items will be packed into these boxes depending based on item dimensions and volume. Outer dimensions will be passed to australia Post, whereas inner dimensions will be used for packing. Items not fitting into boxes will be packed individually."
+msgstr "商品會依其尺寸和數量包裝到這些便利箱內。 外部尺寸會傳送給澳大利亞郵政，內部尺寸則會用於包裝。 不適合裝箱的商品將單獨包裝。"
+
+#: includes/views/html-box-packing.php:66
+msgid "Remove selected box(es)"
+msgstr "移除選取的箱子"
+
+#: includes/views/html-box-packing.php:65
+msgid "Add Box"
+msgstr "新增箱子"
+
+#: includes/views/html-box-packing.php:58
+#: includes/views/html-box-packing.php:161
+msgid "Enabled"
+msgstr "啟用"
+
+#: includes/views/html-box-packing.php:57
+#: includes/views/html-box-packing.php:153
+#: includes/views/html-box-packing.php:204
+msgid "Type"
+msgstr "類型"
+
+#: includes/views/html-box-packing.php:56
+msgid "Max Weight"
+msgstr "最大重量"
+
+#: includes/views/html-box-packing.php:55
+msgid "Weight of box"
+msgstr "箱重"
+
+#: includes/views/html-box-packing.php:54
+msgid "Inner Height"
+msgstr "內部高度"
+
+#: includes/views/html-box-packing.php:53
+msgid "Inner Width"
+msgstr "內部寬度"
+
+#: includes/views/html-box-packing.php:52
+msgid "Inner Length"
+msgstr "內部長度"
+
+#: includes/views/html-box-packing.php:51
+msgid "Outer Height"
+msgstr "外部高度"
+
+#: includes/views/html-box-packing.php:50
+msgid "Outer Width"
+msgstr "外部寬度"
+
+#: includes/views/html-box-packing.php:49
+msgid "Outer Length"
+msgstr "外部長度"
+
+#: includes/views/html-box-packing.php:48
+#: includes/views/html-box-packing.php:98
+#: includes/views/html-box-packing.php:195
+#: includes/views/html-box-packing.php:210 includes/views/html-services.php:17
+msgid "Name"
+msgstr "姓名"
+
+#: includes/views/html-box-packing.php:10
+msgid "Box Sizes"
+msgstr "箱子尺寸"
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1437
+#: includes/class-wc-shipping-australia-post.php:1562
+msgid "Product #%d is missing weight/dimensions. Aborting."
+msgstr "商品 #%d 缺少重量/尺寸。 正在中止。"
+
+#. translators: %d is product ID.
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1399
+#: includes/class-wc-shipping-australia-post.php:1468
+msgid "Product %d has invalid weight/dimensions. Aborting. See <a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">the Australia Post package guidelines</a>."
+msgstr "商品 %d 的重量/尺寸無效。 正在中止。 請參閱<a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">澳大利亞郵政包裹指南</a>。"
+
+#: includes/class-wc-shipping-australia-post.php:1379
+msgid "Package is too heavy. Splitting."
+msgstr "包裹過重。 正在拆分。"
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1361
+msgid "Product #%d is missing weight. Aborting."
+msgstr "商品 #%d 缺少重量。 正在中止。"
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1355
+#: includes/class-wc-shipping-australia-post.php:1431
+#: includes/class-wc-shipping-australia-post.php:1542
+msgid "Product #%d is virtual. Skipping."
+msgstr "商品 #%d 為虛擬商品。 正在跳過。"
+
+#. translators: %d is package ID.
+#: includes/class-wc-shipping-australia-post.php:1111
+msgid "Package %d"
+msgstr "包裹 %d"
+
+#: includes/class-wc-shipping-australia-post.php:800
+msgid "from_postcode is missing. Please check your Origin Postcode."
+msgstr "缺少 from_postcode。 請檢查你的寄件地郵遞區號。"
+
+#: includes/class-wc-shipping-australia-post.php:795
+msgid "to_postcode is missing. Destination post code is missing."
+msgstr "缺少 to_postcode。 缺少目的地郵遞區號。"
+
+#: includes/class-wc-shipping-australia-post.php:773
+msgid "Australia Post debug mode is on - to hide these messages, turn debug mode off in the settings."
+msgstr "已開啟澳大利亞郵政偵錯模式：若要隱藏相關訊息，請在設定中關閉偵錯模式。"
+
+#: includes/class-wc-shipping-australia-post.php:615
+msgid "Enable debug mode to show debugging information on your cart/checkout."
+msgstr "啟用偵錯模式以在購物車/結帳畫面顯示偵錯資訊。"
+
+#: includes/class-wc-shipping-australia-post.php:612
+msgid "Enable debug mode"
+msgstr "啟用除錯模式"
+
+#: includes/class-wc-shipping-australia-post.php:611
+msgid "Debug Mode"
+msgstr "偵錯模式"
+
+#: includes/class-wc-shipping-australia-post.php:606
+msgid "Leave blank to use our API Key."
+msgstr "若要使用我們的 API 金鑰，請保持空白。"
+
+#: includes/class-wc-shipping-australia-post.php:604
+msgid "API Key"
+msgstr "API 金鑰"
+
+#: includes/class-wc-shipping-australia-post.php:601
+msgid "Your API access details are obtained from the Australia Post website. You can obtain your <a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">own key here</a>, or just use ours."
+msgstr "API 存取詳細資訊可從澳大利亞郵政網站取得。 你可以<a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">在此取得自己的金鑰</a>，或直接使用我們的金鑰。"
+
+#: includes/class-wc-shipping-australia-post.php:599
+msgid "API Settings"
+msgstr "API 設定"
+
+#: includes/class-wc-shipping-australia-post.php:589
+msgid "Offer the customer the cheapest rate only, anonymously"
+msgstr "只向顧客提供最便宜的費率 (以匿名方式)"
+
+#: includes/class-wc-shipping-australia-post.php:588
+msgid "Offer the customer all returned rates"
+msgstr "向顧客提供所有退貨費率"
+
+#: includes/class-wc-shipping-australia-post.php:583
+msgid "Offer Rates"
+msgstr "提供費率"
+
+#: includes/class-wc-shipping-australia-post.php:578
+msgid "Disable Satchel Rates"
+msgstr "停用郵包費率"
+
+#: includes/class-wc-shipping-australia-post.php:577
+msgid "Prioritze Satchel Rates"
+msgstr "優先使用郵包費率"
+
+#: includes/class-wc-shipping-australia-post.php:576
+msgid "Enable Satchel Rates"
+msgstr "啟用郵包費率"
+
+#: includes/class-wc-shipping-australia-post.php:573
+msgid "Satchel Rates"
+msgstr "郵包費率"
+
+#: includes/class-wc-shipping-australia-post.php:567
+msgid "Maximum weight per package in kg."
+msgstr "每個包裹的最大重量 (單位為公斤)。"
+
+#: includes/class-wc-shipping-australia-post.php:564
+msgid "Maximum weight (kg)"
+msgstr "最大重量 (公斤)"
+
+#: includes/class-wc-shipping-australia-post.php:560
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr "推薦：根據重量和尺寸裝箱"
+
+#: includes/class-wc-shipping-australia-post.php:559
+msgid "Weight of all items"
+msgstr "所有商品的重量"
+
+#: includes/class-wc-shipping-australia-post.php:558
+msgid "Default: Pack items individually"
+msgstr "預設：單獨包裝商品"
+
+#: includes/class-wc-shipping-australia-post.php:553
+msgid "Parcel Packing Method"
+msgstr "包裹包裝方式"
+
+#: includes/class-wc-shipping-australia-post.php:550
+msgid "The following settings determine the rates you offer your customers."
+msgstr "以下設定決定了提供給顧客的費率。"
+
+#: includes/class-wc-shipping-australia-post.php:548
+msgid "Rates and Services"
+msgstr "費率和服務"
+
+#: includes/class-wc-shipping-australia-post.php:544
+msgid "Calculate shipping rates excluding tax (if you plan to add tax via WooCommerce's tax system). By default rates returned by the Australia Post API include tax."
+msgstr "計算不含稅運費 (若你打算透過 WooCommerce 稅務系統加入稅金)。 根據預設，澳大利亞郵政 API 傳回的費率包含稅金。"
+
+#: includes/class-wc-shipping-australia-post.php:542
+msgid "Calculate Rates Excluding Tax"
+msgstr "計算含稅費率"
+
+#: includes/class-wc-shipping-australia-post.php:541
+msgid "Tax"
+msgstr "稅金"
+
+#: includes/class-wc-shipping-australia-post.php:537
+msgid "Enter the postcode for the <strong>sender</strong>."
+msgstr "輸入<strong>寄件人</strong>的郵遞區號。"
+
+#: includes/class-wc-shipping-australia-post.php:535
+msgid "Origin Postcode"
+msgstr "寄件地郵遞區號"
+
+#: includes/class-wc-shipping-australia-post.php:531
+msgid "This controls the title which the user sees during checkout."
+msgstr "控制使用者在結帳時所看到的標題."
+
+#: includes/class-wc-shipping-australia-post.php:529
+msgid "Method Title"
+msgstr "方法標題"
+
+#: includes/class-wc-shipping-australia-post.php:214
+msgid "The Australia Post extension obtains rates dynamically from the Australia Post API during cart/checkout."
+msgstr "澳大利亞郵政擴充功能會在你進入購物車/結帳畫面時，透過澳大利亞郵政 API 動態取得費率。"
+
+#. translators: %s is privacy page link.
+#: includes/class-wc-australia-post-privacy.php:30
+msgid "By using this extension, you may be storing personal data or sharing data with an external service. <a href=\"%s\" target=\"_blank\">Learn more about how this works, including what you may want to include in your privacy policy.</a>"
+msgstr "使用此擴充程式，表示你可能正在儲存個人資料或與外部服務分享資料。 <a href=\"%s\" target=\"_blank\">詳細瞭解其運作方式，包括你可能希望加入隱私權政策的內容。</a>"
+
+#: includes/class-wc-australia-post-privacy.php:22
+#: includes/class-wc-shipping-australia-post.php:213
+#: includes/class-wc-shipping-australia-post.php:532
+msgid "Australia Post"
+msgstr "澳大利亞郵政"

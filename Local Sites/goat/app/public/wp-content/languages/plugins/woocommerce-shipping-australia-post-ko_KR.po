@@ -1,0 +1,338 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-06-13 09:54:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/2.4.0-alpha\n"
+"Language: ko_KR\n"
+"Project-Id-Version: WooCommerce - Extensions - woocommerce-shipping-australia-post\n"
+
+#: includes/class-wc-shipping-australia-post.php:656
+msgid "The Australia Post API key you entered is invalid. Please make sure you entered a valid key (%1$swhich can be obtained here%2$s) and not your WooCommerce license key. Our API key will be used instead."
+msgstr "입력하신 호주 우체국 API가 유효하지 않습니다. 유효한 키(%1$s여기에서 가져올 수 있음%2$s)를 입력했으며 우커머스 라이선스 키가 아닌지 확인하세요. 당사 API 키가 대신에 사용됩니다."
+
+#. translators: %s Admin link start and end
+#: includes/class-wc-shipping-australia-post-init.php:247
+msgid "Australia Post now supports shipping zones. The zone settings were added to a new Australia Post method on the \"Rest of the World\" Zone. See the zones %1$shere%2$s "
+msgstr "호주 우체국에서는 이제 배송 구역을 지원합니다. \"세계 다른 지역\" 구역의 새로운 호주 우체국 방법에 구역 설정이 추가되었습니다. %1$s여기%2$s에서 구역 참조 "
+
+#. translators: %s Link to WooCommerce
+#: includes/class-wc-shipping-australia-post-init.php:168
+msgid "WooCommerce Australia Post Shipping requires %s to be installed and active."
+msgstr "우커머스 호주 우체국 배송을 이용하려면 %s을(를) 설치하고 활성화해야 합니다."
+
+#: includes/class-wc-shipping-australia-post-init.php:157
+msgid "Docs"
+msgstr "문서"
+
+#: includes/class-wc-shipping-australia-post-init.php:156
+msgid "Support"
+msgstr "고객지원"
+
+#: includes/class-wc-shipping-australia-post-init.php:155
+msgid "Settings"
+msgstr "설정"
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:98
+msgid "Australia Post requires that the <a href=\"%s\">base country/region</a> is set to Australia."
+msgstr "호주 우체국을 이용하려면 <a href=\"%s\">기본 국가/지역</a>이 호주로 설정되어야 합니다."
+
+#. translators: %1$s Link to General Tab, %2$s end of link
+#: includes/class-wc-shipping-australia-post-init.php:93
+msgid "Australia Post requires that the %1$scurrency%2$s is set to Australian Dollars."
+msgstr "호주 우체국을 이용하려면 %1$s통화%2$s가 호주 달러로 설정되어야 합니다."
+
+#: includes/views/html-services.php:22
+msgid "Adjustment (%)"
+msgstr "조정(%)"
+
+#. translators: %s is currency symbol.
+#: includes/views/html-services.php:21
+msgid "Adjustment (%s)"
+msgstr "조정(%s)"
+
+#: includes/views/html-services.php:19
+msgid "Signature / Registered"
+msgstr "서명/등록됨"
+
+#: includes/views/html-services.php:18
+msgid "Extra Cover"
+msgstr "추가 커버"
+
+#: includes/views/html-services.php:16
+msgid "Enable"
+msgstr "활성"
+
+#: includes/views/html-services.php:15
+msgid "Service"
+msgstr "서비스"
+
+#: includes/views/html-services.php:10
+msgid "Services"
+msgstr "서비스"
+
+#: includes/views/html-box-packing.php:157
+#: includes/views/html-box-packing.php:208
+msgid "Tube"
+msgstr "원통"
+
+#: includes/views/html-box-packing.php:156
+#: includes/views/html-box-packing.php:207
+msgid "Packet"
+msgstr "소화물"
+
+#: includes/views/html-box-packing.php:155
+#: includes/views/html-box-packing.php:206
+msgid "Envelope"
+msgstr "봉투"
+
+#: includes/views/html-box-packing.php:154
+#: includes/views/html-box-packing.php:205
+msgid "Box"
+msgstr "상자"
+
+#: includes/views/html-box-packing.php:70
+msgid "Items will be packed into these boxes depending based on item dimensions and volume. Outer dimensions will be passed to australia Post, whereas inner dimensions will be used for packing. Items not fitting into boxes will be packed individually."
+msgstr "아이템 규격과 부피에 따라 이러한 상자에 아이템이 포장됩니다. 외부 규격은 호주 우체국에 전달되고, 내부 규격은 포장에 사용됩니다. 상자가 맞지 않는 아이템은 개별적으로 포장됩니다."
+
+#: includes/views/html-box-packing.php:66
+msgid "Remove selected box(es)"
+msgstr "선택한 상자 제거"
+
+#: includes/views/html-box-packing.php:65
+msgid "Add Box"
+msgstr "상자 추가"
+
+#: includes/views/html-box-packing.php:58
+#: includes/views/html-box-packing.php:161
+msgid "Enabled"
+msgstr "켜짐"
+
+#: includes/views/html-box-packing.php:57
+#: includes/views/html-box-packing.php:153
+#: includes/views/html-box-packing.php:204
+msgid "Type"
+msgstr "방식"
+
+#: includes/views/html-box-packing.php:56
+msgid "Max Weight"
+msgstr "최대 무게"
+
+#: includes/views/html-box-packing.php:55
+msgid "Weight of box"
+msgstr "상자 무게"
+
+#: includes/views/html-box-packing.php:54
+msgid "Inner Height"
+msgstr "내부 높이"
+
+#: includes/views/html-box-packing.php:53
+msgid "Inner Width"
+msgstr "내부 너비"
+
+#: includes/views/html-box-packing.php:52
+msgid "Inner Length"
+msgstr "내부 길이"
+
+#: includes/views/html-box-packing.php:51
+msgid "Outer Height"
+msgstr "외부 높이"
+
+#: includes/views/html-box-packing.php:50
+msgid "Outer Width"
+msgstr "외부 너비"
+
+#: includes/views/html-box-packing.php:49
+msgid "Outer Length"
+msgstr "외부 길이"
+
+#: includes/views/html-box-packing.php:48
+#: includes/views/html-box-packing.php:98
+#: includes/views/html-box-packing.php:195
+#: includes/views/html-box-packing.php:210 includes/views/html-services.php:17
+msgid "Name"
+msgstr "이름"
+
+#: includes/views/html-box-packing.php:10
+msgid "Box Sizes"
+msgstr "상자 크기"
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1437
+#: includes/class-wc-shipping-australia-post.php:1562
+msgid "Product #%d is missing weight/dimensions. Aborting."
+msgstr "%d번 상품에 무게/규격이 없습니다. 중단하는 중입니다."
+
+#. translators: %d is product ID.
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1399
+#: includes/class-wc-shipping-australia-post.php:1468
+msgid "Product %d has invalid weight/dimensions. Aborting. See <a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">the Australia Post package guidelines</a>."
+msgstr "%d 상품에 유효하지 않은 무게/규격이 있습니다. 중단하는 중입니다. <a href=\"https://auspost.com.au/business/shipping/check-sending-guidelines/size-weight-guidelines\">호주 우체국 패키지 가이드라인</a> 참조"
+
+#: includes/class-wc-shipping-australia-post.php:1379
+msgid "Package is too heavy. Splitting."
+msgstr "패키지가 너무 무겁습니다. 분할하는 중입니다."
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1361
+msgid "Product #%d is missing weight. Aborting."
+msgstr "%d번 상품에 무게가 없습니다. 중단하는 중입니다."
+
+#. translators: %d product id.
+#: includes/class-wc-shipping-australia-post.php:1355
+#: includes/class-wc-shipping-australia-post.php:1431
+#: includes/class-wc-shipping-australia-post.php:1542
+msgid "Product #%d is virtual. Skipping."
+msgstr "%d번 상품이 가상 상품입니다. 건너뛰는 중입니다."
+
+#. translators: %d is package ID.
+#: includes/class-wc-shipping-australia-post.php:1111
+msgid "Package %d"
+msgstr "패키지 %d"
+
+#: includes/class-wc-shipping-australia-post.php:800
+msgid "from_postcode is missing. Please check your Origin Postcode."
+msgstr "from_postcode가 없습니다. 출발지 우편번호를 확인하세요."
+
+#: includes/class-wc-shipping-australia-post.php:795
+msgid "to_postcode is missing. Destination post code is missing."
+msgstr "to_postcode가 없습니다. 목적지 우편번호가 없습니다."
+
+#: includes/class-wc-shipping-australia-post.php:773
+msgid "Australia Post debug mode is on - to hide these messages, turn debug mode off in the settings."
+msgstr "호주 우체국 디버그 모드로 설정되어 있습니다. 이러한 메시지를 숨기려면 설정에서 디버그 모드를 끄기로 전환하세요."
+
+#: includes/class-wc-shipping-australia-post.php:615
+msgid "Enable debug mode to show debugging information on your cart/checkout."
+msgstr "장바구니/계산에 대한 디버깅 정보를 표시하려면 디버그 모드를 활성화하세요."
+
+#: includes/class-wc-shipping-australia-post.php:612
+msgid "Enable debug mode"
+msgstr "디버그 모드 활성화"
+
+#: includes/class-wc-shipping-australia-post.php:611
+msgid "Debug Mode"
+msgstr "디버그 모드"
+
+#: includes/class-wc-shipping-australia-post.php:606
+msgid "Leave blank to use our API Key."
+msgstr "당사 API 키를 사용하려면 비워두세요."
+
+#: includes/class-wc-shipping-australia-post.php:604
+msgid "API Key"
+msgstr "API 키"
+
+#: includes/class-wc-shipping-australia-post.php:601
+msgid "Your API access details are obtained from the Australia Post website. You can obtain your <a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">own key here</a>, or just use ours."
+msgstr "API 접근 상세 정보는 호주 우체국 웹사이트에서 가져옵니다. 여기에서 <a href=\"https://developers.auspost.com.au/apis/pacpcs-registration\">자신의 키</a>를 가져오거나 그냥 당사 키를 사용할 수 있습니다."
+
+#: includes/class-wc-shipping-australia-post.php:599
+msgid "API Settings"
+msgstr "API 설정"
+
+#: includes/class-wc-shipping-australia-post.php:589
+msgid "Offer the customer the cheapest rate only, anonymously"
+msgstr "고객에게 익명으로 최저 요금만 제시"
+
+#: includes/class-wc-shipping-australia-post.php:588
+msgid "Offer the customer all returned rates"
+msgstr "고객에게 모든 표시된 요금 제시"
+
+#: includes/class-wc-shipping-australia-post.php:583
+msgid "Offer Rates"
+msgstr "요금 제시"
+
+#: includes/class-wc-shipping-australia-post.php:578
+msgid "Disable Satchel Rates"
+msgstr "행낭 요금 비활성화"
+
+#: includes/class-wc-shipping-australia-post.php:577
+msgid "Prioritze Satchel Rates"
+msgstr "행낭 요금 우선순위 지정"
+
+#: includes/class-wc-shipping-australia-post.php:576
+msgid "Enable Satchel Rates"
+msgstr "행낭 요금 활성화"
+
+#: includes/class-wc-shipping-australia-post.php:573
+msgid "Satchel Rates"
+msgstr "행낭 요금"
+
+#: includes/class-wc-shipping-australia-post.php:567
+msgid "Maximum weight per package in kg."
+msgstr "패키지당 최대 무게입니다(kg)."
+
+#: includes/class-wc-shipping-australia-post.php:564
+msgid "Maximum weight (kg)"
+msgstr "최대 무게(kg)"
+
+#: includes/class-wc-shipping-australia-post.php:560
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr "권장: 무게와 규격에 따라 상자에 포장"
+
+#: includes/class-wc-shipping-australia-post.php:559
+msgid "Weight of all items"
+msgstr "모든 아이템의 무게"
+
+#: includes/class-wc-shipping-australia-post.php:558
+msgid "Default: Pack items individually"
+msgstr "기본: 개별적으로 아이템 포장"
+
+#: includes/class-wc-shipping-australia-post.php:553
+msgid "Parcel Packing Method"
+msgstr "화물 포장 방법"
+
+#: includes/class-wc-shipping-australia-post.php:550
+msgid "The following settings determine the rates you offer your customers."
+msgstr "다음과 같은 설정에 따라 고객에게 제시하는 요금이 결정됩니다."
+
+#: includes/class-wc-shipping-australia-post.php:548
+msgid "Rates and Services"
+msgstr "요금 및 서비스"
+
+#: includes/class-wc-shipping-australia-post.php:544
+msgid "Calculate shipping rates excluding tax (if you plan to add tax via WooCommerce's tax system). By default rates returned by the Australia Post API include tax."
+msgstr "세금을 제외한 배송비를 계산합니다(우커머스의 세금 제도를 통해 세금을 추가할 계획인 경우). 기본적으로 세금을 포함한 요금이 호주 우체국에서 반환됩니다."
+
+#: includes/class-wc-shipping-australia-post.php:542
+msgid "Calculate Rates Excluding Tax"
+msgstr "세금 제외 요금 계산"
+
+#: includes/class-wc-shipping-australia-post.php:541
+msgid "Tax"
+msgstr "세금"
+
+#: includes/class-wc-shipping-australia-post.php:537
+msgid "Enter the postcode for the <strong>sender</strong>."
+msgstr "<strong>보내는 사람</strong> 우편번호를 입력합니다."
+
+#: includes/class-wc-shipping-australia-post.php:535
+msgid "Origin Postcode"
+msgstr "출발지 우편번호"
+
+#: includes/class-wc-shipping-australia-post.php:531
+msgid "This controls the title which the user sees during checkout."
+msgstr "이것은 사용자가 결제시 보는 제목을 제어합니다."
+
+#: includes/class-wc-shipping-australia-post.php:529
+msgid "Method Title"
+msgstr "방법 제목"
+
+#: includes/class-wc-shipping-australia-post.php:214
+msgid "The Australia Post extension obtains rates dynamically from the Australia Post API during cart/checkout."
+msgstr "호주 우체국 확장 기능에서는 장바구니/계산 중에 호주 우체국 API에서 동적으로 요금을 가져옵니다."
+
+#. translators: %s is privacy page link.
+#: includes/class-wc-australia-post-privacy.php:30
+msgid "By using this extension, you may be storing personal data or sharing data with an external service. <a href=\"%s\" target=\"_blank\">Learn more about how this works, including what you may want to include in your privacy policy.</a>"
+msgstr "이 확장을 사용하면 개인 데이터를 저장하거나 외부 서비스와 데이터를 공유할 수 있습니다. <a href=\"%s\" target=\"_blank\">개인정보 취급방침에 포함하면 좋을 내용을 포함하여 작동 방식에 대해 자세히 알아보세요.</a>"
+
+#: includes/class-wc-australia-post-privacy.php:22
+#: includes/class-wc-shipping-australia-post.php:213
+#: includes/class-wc-shipping-australia-post.php:532
+msgid "Australia Post"
+msgstr "호주 우체국"

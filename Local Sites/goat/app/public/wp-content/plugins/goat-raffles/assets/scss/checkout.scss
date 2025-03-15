@@ -1,0 +1,985 @@
+.woocommerce-checkout {
+    color: #fff;
+
+    .main {
+        padding-top: 0;
+    }
+
+    &.woocommerce-order-received {
+        main {
+            padding-top: 115px;
+        }
+    }
+
+    .page-container {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    h1 {
+        margin: 90px 0 34px;
+        text-align: center;
+        font-family: 'Kuunari';
+        font-size: 45px;
+        font-weight: 700;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+
+    .woocommerce-form-login-wrap {
+        padding: 20px;
+        margin-bottom: 25px;
+        border-radius: 19px;
+        border: 1px solid #3B393B;
+        // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+
+        .showlogin {
+            span {
+                color: #DEFF31;
+            }
+        }
+    }
+
+    .woocommerce-form-login {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        gap: 16px;
+        @media (max-width: 991px) {
+            flex-direction: column;
+        }
+
+        p {
+            margin: 0;
+
+            &:first-child {
+                width: 100%;
+            }
+        }
+
+        .clear {
+            display: none;
+        }
+
+        .form-row {
+            width: calc(25% - (48px / 4));
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 5px;
+            }
+
+            input {
+                width: 100%;
+                padding: 12px 14px;
+                border-radius: 12px;
+                background: #454242;
+                border: none;
+                outline: none;
+                color: #fff;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 125%;
+
+                &::placeholder {
+                    color: #696969;
+                }
+            }
+
+            &-last {
+                & ~ .form-row {
+                    display: flex;
+                    align-items: center;
+                    @media (max-width: 991px) {
+                        flex-direction: column;
+                    }
+
+                    label {
+                        margin: 0;
+                        width: 50%;
+                        display: flex;
+                        align-items: center;
+                        column-gap: 16px;
+                        cursor: pointer;
+                        @media (max-width: 991px) {
+                            width: 100%;
+                        }
+
+                        span {
+                            order: 1;
+                        }
+
+                        svg {
+                            width: 24px;
+                            height: 24px;
+
+                            &.checked {
+                                display: none;
+                            }
+                        }
+                    }
+                    
+                    input {
+                        display: none;
+
+                        &:checked {
+                            & ~ {
+                                .checked {
+                                    display: block;
+                                }
+
+                                .unchecked {
+                                    display: none;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .button {
+                width: 50%;
+                height: 50px;
+                padding: 9px 46px;
+                border: none;
+                border-radius: 12px;
+                background: var(--Gradients-Yellow, linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%));
+                box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.1), 1px 1px 10px -1px #FFF inset;
+                color: var(--Main-For-Headline, #121012);
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 112.5%;
+                @media (max-width: 991px) {
+                    width: 100%;
+                    margin-top: 16px;
+                }
+            }
+        }
+
+        .lost_password {
+            margin-bottom: 14px;
+        }
+    }
+
+    #wc-stripe-express-checkout__order-attribution-inputs,
+    #wc-stripe-express-checkout-button-separator,
+    #wc-stripe-payment-request-button-separator,
+    #wc-stripe-express-checkout-element,
+    #wc-stripe-payment-request-wrapper,
+    #points-payment-option {
+        display: none !important;
+    }
+
+    .woocommerce-checkout {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        column-gap: 34px;
+
+        .woocommerce-NoticeGroup {
+            width: 100%;
+            margin-bottom: 26px;
+        }
+
+        .customer-details {
+            width: calc(100% - 465px);
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            &__wrap {
+                padding: 20px;
+                border-radius: 19px;
+                border: 1px solid #3B393B;
+                // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+
+                h3 {
+                    margin: 0 0 5px;
+                    font-family: "Bebas Neue Pro", sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    line-height: 127.273%;
+                    font-variant: all-small-caps;
+
+                    & + p {
+                        margin: 0 0 15px;
+                        font-family: "Bebas Neue Pro", sans-serif;
+                        font-size: 16px;
+                        font-weight: 700;
+                        line-height: 187.5%;
+                    }
+                }
+            }
+        }
+
+        .shipping-details {
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 19px;
+            border: 1px solid #3B393B;
+            // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+            font-variant: normal;
+            font-size: 16px;
+            font-weight: 700;
+
+            h3 {
+                margin: 0 0 15px;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 22px;
+                font-weight: 700;
+                line-height: 127.273%;
+                font-variant: all-small-caps;
+            }
+
+            .woocommerce-shipping-methods {
+                list-style: none;
+                font-size: 16px;
+                line-height: 1.5;
+                font-weight: 700;
+                text-transform: none;
+                font-variant: normal;
+                padding-left: 0;
+                margin: 15px 0 0;
+
+                li {
+                    position: relative;
+                    margin-bottom: 12px;
+
+                    svg {
+                        width: 24px;
+                        height: 24px;
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+
+                        &.checked {
+                            display: none;
+                        }
+                    }
+
+                    input {
+                        display: none;
+
+                        &:checked {
+                            & ~ .unchecked {
+                                display: none;
+                            }
+
+                            & ~ .checked {
+                                display: block;
+                            }
+                        }
+                    }
+
+                    label {
+                        cursor: pointer;
+                        padding-left: 32px;
+                        position: relative;
+                        z-index: 1;
+                    }
+                }
+            }
+        }
+
+        .stripe-payment-form {
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 19px;
+            border: 1px solid #3B393B;
+            // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+
+            .wc_payment_methods {
+                list-style: none;
+                padding-left: 0;
+                margin-bottom: 0;
+
+                fieldset {
+                    padding: 0;
+                    border: none;
+                }
+
+                label {
+                    
+                    &[for=payment_method_stripe] {
+                        display: block;
+                        margin-bottom: 15px;
+                        font-family: "Bebas Neue Pro", sans-serif;
+                        font-size: 22px;
+                        font-weight: 700;
+                        line-height: 127.273%;
+                        font-variant: all-small-caps;
+                    }
+                }
+            }
+
+            .place-order {
+                display: none;
+            }
+        }
+
+        .woocommerce-checkout-review-order {
+            width: 431px;
+            padding: 30px 20px;
+            border-radius: 19px;
+            border: 1px solid #3B393B;
+            // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+            @media (max-width: 991px) {
+                width: 100%;
+                margin-top: 25px;
+            }
+
+            h3 {
+                margin: 0 0 30px;
+                color: var(--Main-White, #FFF);
+                font-family: 'Kuunari';
+                font-size: 35px;
+                font-weight: 700;
+                line-height: 108.571%;
+                text-transform: uppercase;
+            }
+
+            .cart_item {
+                width: 100%;
+                margin-bottom: 8px;
+                padding: 11px 18px;
+                border-radius: 16px;
+                background: #222;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                @media (max-width: 768px) {
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                }
+
+                .product-thumbnail {
+                    width: 67px;
+                    @media (max-width: 768px) {
+                        order: 1;
+                    }
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        object-fit: contain;
+                        object-position: left center;
+                    }
+                }
+
+                .product-name {
+                    width: calc(100% - (67px + 70px + 54px + 30px));
+                    @media (max-width: 768px) {
+                        order: 0;
+                        width: 100%;
+                        margin-bottom: 8px;
+                    }
+                }
+
+                .product-total {
+                    width: 70px;
+                    @media (max-width: 768px) {
+                        order: 1;
+                        text-align: right;
+                    }
+                }
+
+                .product-quantity {
+                    width: 54px;
+                    padding: 9px 12px;
+                    border-radius: 5px;
+                    border: 1px solid #5C1DC5;
+                    text-align: center;
+                    font-size: 14px;
+                    line-height: 18px;
+                    @media (max-width: 768px) {
+                        order: 1;
+                    }
+                }
+            }
+
+            .table {
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 22px;
+                line-height: 127.273%;
+
+                .tr {
+                    padding: 10px 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    .th, .tr {
+                        display: block;
+                        width: 100%;
+                    }
+
+                    &.order-total {
+                        padding: 0;
+                        justify-content: flex-start;
+                        column-gap: 23px;
+                        font-size: 32px;
+                        font-style: normal;
+                        font-weight: 700;
+                        line-height: 87.5%;
+                        font-variant: normal;
+
+                        .th {
+                            width: unset;
+                            color: #DEFF31;
+                            font-variant: normal;
+                        }
+                    }
+                }
+
+                .th {
+                    font-weight: 700;
+                    font-variant: all-small-caps;
+
+                    span {
+                        color: #DEFF31;
+                    }
+                }
+
+                .td {
+                    text-align: right;
+                    font-weight: 700;
+                }
+
+                hr {
+                    width: 100%;
+                    height: 1px;
+                    border: none;
+                    margin: 20px 0 30px;
+                    background: #434343;
+                }
+            }
+
+            .total-shipping-details {
+                margin-top: 30px;
+                padding-top: 30px;
+                border: none;
+                border-radius: 0;
+                border-top: 1px solid #434343;
+                align-items: flex-start !important;
+
+                h3 {
+                    margin: 0 0 8px;
+                    font-family: "Bebas Neue Pro", sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    line-height: 127.273%;
+                    font-variant: all-small-caps;
+                }
+
+                p {
+                    margin: 0;
+                    font-size: 16px;
+                }
+
+                .td {
+                    font-family: "Bebas Neue Pro", sans-serif;
+                    font-size: 22px;
+                    font-weight: 700;
+                    line-height: 127.273%;
+                    font-variant: all-small-caps;
+                }
+            }
+
+            .order-total {
+                font-family: 'Kuunari';
+                font-size: 32px;
+                font-weight: 700;
+                line-height: 87.5%;
+                font-variant: all-small-caps;
+
+                th {
+                    text-align: left;
+                    color: var(--Main-Green, #DEFF31);
+                }
+                tr {
+                    color: var(--Main-Green, #fff);
+                    text-align: left;
+                }
+            }
+
+            .cart-discounts {
+                .woocommerce-remove-coupon {
+                    display: none;
+                }
+            }
+
+            .tax-includes {
+                margin: 0;
+                font-size: 18px;
+                color: #696969;
+            }
+
+            .place-order {
+                margin-top: 30px;
+            }
+        }
+    }
+
+    .woocommerce-account-fields,
+    .woocommerce-shipping-fields {
+        margin-top: 12px;
+
+        p, h3 {
+            margin: 0;
+        }
+
+        .woocommerce-form__label {
+            display: flex;
+            align-items: center;
+            column-gap: 8px;
+            cursor: pointer;
+            font-family: "Bebas Neue Pro", sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 24px;
+
+            svg {
+                width: 24px;
+                height: 24px;
+
+                &.checked {
+                    display: none;
+                }
+            }
+
+            input {
+                display: none;
+
+                &:checked {
+                    & ~ .unchecked {
+                        display: none;
+                    }
+
+                    & ~ .checked {
+                        display: block;
+                    }
+                }
+            }
+        }
+
+        .woocommerce-shipping-fields__field-wrapper {
+            margin-top: 12px;
+        }
+    }
+
+    .woocommerce-billing-fields__field-wrapper,
+    .woocommerce-shipping-fields__field-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+
+        .form-row {
+            margin: 0;
+            width: calc(50% - 8px);
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            &.address-field {
+                width: 100%;
+            }
+
+            input,
+            select,
+            textarea {
+                width: 100%;
+                padding: 12px 14px;
+                border-radius: 12px;
+                background: #454242;
+                border: none;
+                color: #fff;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 125%;
+
+                &::placeholder {
+                    color: #9c9c9c;
+                }
+            }
+
+            strong {
+                display: block;
+                width: 100%;
+                padding: 12px 14px;
+                border-radius: 12px;
+                background: #454242;
+                border: none;
+                color: #fff;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 125%;
+            }
+        }
+
+        .select2 {
+            display: block;
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: #454242;
+            border: none;
+            color: #fff;
+            font-family: "Bebas Neue Pro", sans-serif;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 125%;
+
+            &-selection {
+                margin: 0;
+                border: none;
+                background: transparent;
+
+                &__placeholder {
+                    color: inherit;
+                }
+
+                &__rendered {
+                    padding: 0;
+                    color: inherit;
+                }
+
+                &__arrow {
+                    top: 12px;
+                    right: 12px;
+                }
+            }
+        }
+    }
+
+    .place-order {
+        .button {
+            width: 320px;
+            max-width: 100%;
+            height: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 9px 46px;
+            border: none;
+            border-radius: 12px;
+            background: var(--Gradients-Yellow, linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%));
+            box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.10), 1px 1px 10px -1px #FFF inset;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            color: var(--Main-For-Headline, #121012);
+            font-family: "Bebas Neue Pro", sans-serif;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 112.5%;
+        }
+    }
+
+    .select2-container {
+
+        .select2-dropdown {
+            overflow: hidden;
+            border-radius: 12px;
+            background: #454242;
+            color: #fff;
+        }
+
+        .select2-results {
+
+            &__option {
+
+                &--highlighted {
+                    background: #121012;
+                }
+            }
+        }
+    }
+}
+
+
+/** 
+* Thank you page
+*/
+.woocommerce-order-received {
+    
+    .woocommerce-thankyou-order-received {
+        h2 {
+            margin: 0 0 10px;
+            text-align: left;
+            color: #FFF;
+            font-family: 'Kuunari';
+            font-size: 35px;
+            line-height: 108.571%;
+            text-transform: uppercase;
+            @media (max-width: 768px) {
+                font-size: 24px;
+            }
+
+            & + h2 {
+                margin-bottom: 35px;
+                background: var(--Gradients-Green, linear-gradient(24deg, #98E705 13.41%, #008C00 81.74%));
+                background-clip: text;
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+        }
+    }
+
+    .details-title {
+        margin-bottom: 14px;
+        padding: 16px 20px;
+        border-radius: 10px;
+        border: 1px solid var(--Gradients-Linear, #3B393B);
+        // mask-image: linear-gradient(160deg, black 0%, black 70%, transparent 100%);
+        background: #121012;
+        color: #9C9C9C;
+        font-family: "Bebas Neue Pro", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 137.5%;
+    }
+
+    .details-table {
+        border-radius: 19px 19px 0 0;
+        border: 1px solid #3B393B;
+        padding: 25px 20px;
+        @media (max-width: 768px) {
+            border: none;
+            padding: 0;
+        }
+
+        .item-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 16px;
+            background: #222;
+            padding: 11px 18px;
+            @media (max-width: 768px) {
+                column-gap: 25px;
+                justify-content: flex-start;
+            }
+
+            &:not(:last-child) {
+                margin-bottom: 8px;
+            }
+
+            .col {
+                p {
+                    margin: 0;
+                }
+            }
+
+            .item-meta {
+                width: 35%;
+                display: flex;
+                align-items: center;
+                column-gap: 10px;
+                @media (max-width: 768px) {
+                    width: 100%;
+                    margin-bottom: 25px;
+                }
+            }
+
+            .thumbnail {
+                width: 83px;
+                height: 66px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                    object-position: center;
+                    @media (max-width: 768px) {
+                        object-position: left center;
+                    }
+                }
+            }
+
+            .quantity {
+                @media (max-width: 768px) {
+                    width: unset;
+                }
+
+                p {
+                    width: 54px;
+                    padding: 9px 12px;
+                    border-radius: 5px;
+                    border: 1px solid #5C1DC5;
+                    text-align: center;
+                    font-family: 'Kuunari';
+                    font-size: 14px;
+                    font-weight: 700;
+                    line-height: 128.571%;
+                }
+            }
+
+            .price {
+                width: 35%;
+                text-align: right;
+                color: #D7D7D7;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: normal;
+                @media (max-width: 768px) {
+                    width: unset;
+                }
+            }
+        }
+    }
+
+    .woocommerce-order-overview {
+        list-style: none;
+        padding: 25px 20px;
+        border: 1px solid #3B393B;
+        border-top: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        @media (max-width: 768px) {
+            margin-top: 25px;
+            border-radius: 19px 19px 0 0;
+            border: 1px solid #3B393B;
+        }
+
+        & > div {
+            width: 35%;
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            p {
+                margin: 0;
+                display: flex;
+                align-items: center;
+                column-gap: 80px;
+                color: #9C9C9C;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 18px;
+                font-weight: 700;
+                line-height: normal;
+                @media (max-width: 991px) {
+                    font-size: 16px;
+                    column-gap: 25px;
+                }
+    
+                strong {
+                    display: block;
+                    width: 150px;
+                    font-weight: 600;
+                    color: #fff;
+                    @media (max-width: 991px) {
+                        text-align: left;
+                    }
+                }
+
+                span {
+                    @media (max-width: 991px) {
+                        width: calc(100% - 175px);
+                        text-align: right;
+                    }
+                }
+            }
+        }
+    }
+
+    .woocommerce-order-total {
+        margin: 0 0 30px;
+        padding: 25px 20px;
+        border-top: 0;
+        border-radius: 0 0 19px 19px;
+        border: 1px solid #3B393B;
+        color: var(--Main-Green, #fff);
+        font-family: 'Kuunari';
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 87.5%;
+        font-variant: all-small-caps;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        column-gap: 23px;
+
+        strong {
+            color: var(--Main-Green, #DEFF31);
+        }
+    }
+
+    .customer-details {
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 19px;
+        border: 1px solid #3B393B;
+
+        & > div {
+            width: 50%;
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+
+            h3 {
+                margin: 0;
+                padding: 22px 18px 18px;
+                color: var(--Main-White, #FFF);
+                font-family: "Bebas Neue Pro", sans-serif;
+                text-align: center;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: normal;
+            }
+
+            ul {
+                margin: 0;
+                padding: 18px 25px 39px;
+                list-style: none;
+                color: #9C9C9C;
+                font-family: "Bebas Neue Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 137.5%;
+
+                li {
+                    &:not(:last-child) {
+                        margin-bottom: 10px;
+                    }
+                }
+            }
+
+            &:first-child {
+                h3 {
+                    border-right: 1px solid #3B393B;
+                    border-bottom: 1px solid #3B393B;
+                }
+
+                ul {
+                    border-right: 1px solid #3B393B;
+                }
+            }
+
+            &:last-child {
+                h3 {
+                    border-bottom: 1px solid #3B393B;
+                    @media (max-width: 991px) {
+                        border-top: 1px solid #3B393B;
+                    }
+                }
+            }
+        }
+    }
+}

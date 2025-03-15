@@ -1,0 +1,346 @@
+.gt_b {
+
+   .container {
+
+      .draw {
+         margin-bottom: 85px;
+         @media (max-width: 768px) {
+            margin-bottom: 0px;
+         }
+
+         .headline-draw {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            margin-bottom: 40px;
+            @media (max-width: 768px) {
+               margin-bottom: 25px;
+            }
+
+            &__title {
+               color: #FFF;
+               text-align: center;
+               font-family: 'Kuunari';
+               font-size: 64px;
+               font-weight: 700;
+               line-height: 1.15;
+               text-transform: uppercase;
+               margin-bottom: 26px;
+               @media (max-width: 768px) {
+                  font-size: 45px;
+                  line-height: 1.2;
+                  margin-bottom: 12px;
+               }
+               @media (max-width: 576px) {
+                  padding-left: 50px;
+                  padding-right: 50px;
+               }
+               span {
+                  @media (max-width: 576px) {
+                     display: block;
+                  }
+               }
+            }
+         
+            &__subtitle {
+               max-width: 550px;
+               font-family: "Bebas Neue Pro", sans-serif;
+               display: flex;
+               padding: 12px 12px 12px 20px;
+               align-items: center;
+               align-self: center;
+               justify-content: center;
+               gap: 18px;
+               border-radius: 17px;
+               border: 1px solid #01E8FF;
+               background: linear-gradient(24deg, rgba(1, 232, 255, 0.10) 13.41%, rgba(12, 126, 251, 0.10) 81.74%);
+               @media (max-width: 768px) {
+                     font-size: 14px;
+                     line-height: 1.28;
+                     padding: 14px;
+                     gap: 14px;
+                     border-radius: 12px;
+                  }
+            }
+         
+               &__text {
+                  color: #FFF;
+                  text-align: center;
+                  line-height: 1.25;
+                  @media (max-width: 768px) {
+                     text-align: left;
+                  }
+               }
+         
+               &__link {
+                  display: flex;
+                  padding: 9px 14px;
+                  align-items: center;
+                  gap: 10px;
+                  border-radius: 12px;
+                  background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%);
+                  box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.10), 1px 1px 10px -1px #FFF inset;
+                  @media (max-width: 768px) {
+                     padding: 9px 18px;
+                     gap: 6px;
+                  }
+               }
+
+                  &__img-link {
+                     width: 20px;
+                     height: 20px;
+                     overflow: hidden;
+                  }
+         
+                  &__text-link {
+                     color: #121012;
+                     text-align: center;
+                     font-weight: 700;
+                     line-height: 1.25;
+                     @media (max-width: 768px) {
+                           font-size: 12px;
+                           line-height: 1;
+                        }
+                  }
+         }
+
+         .block {
+         
+            &__head {
+               width: 100%;
+               font-family: "Bebas Neue Pro", sans-serif;
+               display: flex;
+               padding: 16px 20px;
+               justify-content: space-between;
+               align-items: center;
+               gap: 10px;
+               border-radius: 10px;
+               border: 1px solid #3B393B;
+               background: #121012;
+               margin-bottom: 8px;
+               @media (max-width: 768px) {
+                     display: none;
+                  }
+            }
+               &__prize-head,
+               &__date-head, 
+               &__time-head, 
+               &__reminder-head {
+                  min-width: 30%;
+                  color: #9C9C9C;
+                  font-weight: 700;
+                  line-height: 1.38;
+               }
+            
+               &__prize-head {
+                  min-width: 28%;
+               }
+
+               &__reminder-head {
+                  text-align: right;
+               }
+
+            &__row {
+               font-family: "Bebas Neue Pro", sans-serif;
+               display: flex;
+               padding: 16px 20px;
+               justify-content: space-between;
+               align-items: center;
+               gap: 10px;
+               border-radius: 16px;
+               background: #222;
+               margin-bottom: 8px;
+               @media (max-width: 768px) {
+                     padding: 14px;
+                     border-radius: 12px;
+                  }
+
+               &:nth-child(even) {
+                  background-color: #191919;
+               }
+            }
+
+            &__group-row,
+            &__group-head {
+               display: flex;
+               flex-grow: 1;
+               justify-content: space-between;
+               align-items: center;
+               gap: 10px;
+               @media (max-width: 576px) {
+                  flex-direction: column;
+                  align-items: end;
+                  gap: 0;
+                  text-align: right;
+               }
+            }
+
+               &__name-row,
+               &__textname-row,
+               &__time-row,
+               &__date-row {
+                  min-width: 30%;
+                  color: #CBCBCB;
+                  font-weight: 700;
+                  line-height: 1.38;
+                  @media (max-width: 768px) {
+                        font-size: 12px;
+                        line-height: 1.17;
+                     }
+               }
+               
+               &__name-row {
+                  min-width: 28%;
+                  display: flex;
+                  gap: 15px;
+                  align-items: center;
+                  justify-content: flex-start;
+                  @media (max-width: 768px) {
+                     min-width: 22%;
+                     flex-direction: column;
+                     gap: 7px;
+                     justify-content: center;
+                     align-items: start;
+                  }
+
+                  .block__textname-row {
+                     @media (max-width: 768px) {
+                        font-size: 14px;
+                     }
+                  }
+               }
+
+                  &__pic-row {
+                     width: 52px;
+                     height: 52px;
+                     overflow: hidden;
+                     padding: 9px 5px;
+                     @media (max-width: 768px) {
+                        padding: 0px;
+                     }
+                     @media (max-width: 768px) {
+                        width: 58px;
+                        height: 58px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                     }
+                  }
+            
+                     &__img-row {
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: contain;
+                     }
+            
+               &__date-row {
+                  @media (max-width: 576px) {
+                     margin-bottom: 7px;
+                  }
+               }
+            
+               &__time-row {
+                  @media (max-width: 576px) {
+                        margin-bottom: 12px;
+                     }
+               }
+
+               .reminder-row {
+                  min-width: 30%;
+                  display: flex;
+                  justify-content: end;
+                  &__link {
+                     display: flex;
+                     border: none;
+                     width: 149px;
+                     padding: 11px 24px;
+                     justify-content: center;
+                     align-items: center;
+                     gap: 10px;
+                     border-radius: 14px;
+                     background: linear-gradient(180deg, rgba(153, 153, 153, 0.32) 0%, rgba(255, 255, 255, 0.32) 51.5%, rgba(153, 153, 153, 0.32) 100%);
+                     @media (max-width: 768px) {
+                           padding: 9px 19px;
+                           border-radius: 9px;
+                           width: unset;
+                        }
+                  }
+               
+                  &__text {
+                     color: #FFF;
+                     font-family: "Bebas Neue Pro", sans-serif;
+                     font-weight: 600;
+                     line-height: 1.25;
+                     @media (max-width: 768px) {
+                           font-size: 12px;
+                           line-height: 1;
+                        }
+                  }
+               
+                  &__img {
+                     width: 22px;
+                     height: 22px;
+                     @media (max-width: 768px) {
+                           width: 18px;
+                           height: 18px;
+                        }
+                  }
+               }
+            
+            &__row--completed {
+               margin-bottom: 25px;
+            }
+
+            &__row--completed .block__textname-row,
+            &__row--completed .block__date-row,
+            &__row--completed .block__time-row {
+               color: #707070;
+            }
+            &__row--completed .reminder-row__text {
+               color: #2D2D2D;
+            }
+
+            .btn {
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               @media (max-width: 768px) {
+                  padding-top: 12px;
+               }
+
+               &__more-draws {
+                  min-width: auto;
+                  display: flex;
+                  padding: 14px 31px 14px 30px;
+                  justify-content: center;
+                  align-items: center;
+                  gap: 10px;
+                  color: #FFF;
+                  border: none;
+                  border-radius: 14px;
+                  background: linear-gradient(180deg, rgba(153, 153, 153, 0.32) 0%, rgba(255, 255, 255, 0.32) 51.5%, rgba(153, 153, 153, 0.32) 100%);
+                  @media (max-width: 576px) {
+                     padding: 12px 22px;
+                  }
+            
+                  &__text-draws {
+                     color: #FFF;
+                     font-weight: 600;
+                     line-height: 1.25;
+                     @media (max-width: 768px) {
+                        font-size: 12px;
+                     }
+                  }
+               
+                  &__img-draws {
+                     width: 22px;
+                     height: 22px;
+                     overflow: hidden;
+                  }
+               }
+            }
+         }
+      }
+   }
+}

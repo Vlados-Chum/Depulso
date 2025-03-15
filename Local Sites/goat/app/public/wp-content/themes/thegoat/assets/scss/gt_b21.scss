@@ -1,0 +1,62 @@
+.gt_b21 {
+
+   // .gt_b21__container
+
+   &__container {
+      max-width: 1440px;
+      padding: 0 34px;
+      margin: 0 auto 70px;
+   }
+
+   // .gt_b21__background
+
+   &__background {
+      width: 100%;
+      height: 520px;
+      border-radius: 16px;
+      padding-top: 70px;
+      position: relative;
+   }
+}
+.background-hero {
+
+   // .background-hero__headline
+
+   &__headline {
+      max-width: 811px;
+      text-align: center;
+      position: absolute;
+      top: 70px;
+      left: 280px;
+
+   }
+
+   // .background-hero__title
+
+   &__title {
+      color: #FFF;
+      text-align: center;
+      font-family: 'Kuunari';
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 1.16;
+      text-transform: uppercase;
+      padding-bottom: 18px;
+   }
+
+   // .background-hero__subtitle
+
+   &__subtitle {
+      color: #FFF;
+      text-align: center;
+      font-family: "SF Pro Display";
+      line-height: 1.38;
+      // font-weight: 400;
+      // font-size: 16px;
+   }
+
+   // .background-hero__cta-bttn
+
+   // &__cta-bttn {
+   // }
+}

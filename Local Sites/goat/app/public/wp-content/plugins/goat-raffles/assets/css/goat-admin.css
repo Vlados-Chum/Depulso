@@ -1,0 +1,238 @@
+li.toplevel_page_goat_database_settings.wp-has-current-submenu>a {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.toplevel_page_goat_database_settings.wp-has-current-submenu>a .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.toplevel_page_goat_database_settings>a:hover {
+    box-shadow: none !important;
+}
+
+li.toplevel_page_goat_database_settings>a::after {
+    border-right-color: #000 !important;
+}
+
+li.toplevel_page_goat_database_settings>a:hover {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.toplevel_page_goat_database_settings>a:hover .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+li.toplevel_page_goat_database_settings:hover .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.menu-icon-goat_raffles {
+    display: none;
+}
+
+li.menu-icon-goat_raffles.wp-menu-open~li.toplevel_page_goat_database_settings>a {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.menu-icon-goat_raffles.wp-menu-open~li.toplevel_page_goat_database_settings .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.menu-icon-goat_raffles.wp-menu-open~li.toplevel_page_goat_database_settings .wp-submenu {
+    position: relative !important;
+    z-index: 3 !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    border: 0 none;
+    margin-top: 0;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+li.menu-icon-goat_raffles.wp-menu-open~li.toplevel_page_goat_database_settings>a::after {
+    right: 0;
+    border: 8px solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    top: 9px;
+    z-index: 10000;
+    border-right-color: #000 !important;
+}
+
+
+
+li.menu-icon-goat_feedback {
+    display: none;
+}
+
+li.menu-icon-goat_feedback.wp-menu-open~li.toplevel_page_goat_database_settings>a {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.menu-icon-goat_feedback.wp-menu-open~li.toplevel_page_goat_database_settings .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.menu-icon-goat_feedback.wp-menu-open~li.toplevel_page_goat_database_settings .wp-submenu {
+    position: relative !important;
+    z-index: 3 !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    border: 0 none;
+    margin-top: 0;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+li.menu-icon-goat_feedback.wp-menu-open~li.toplevel_page_goat_database_settings>a::after {
+    right: 0;
+    border: 8px solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    top: 9px;
+    z-index: 10000;
+    border-right-color: #000 !important;
+}
+
+
+
+
+li.menu-icon-previous_winners {
+    display: none;
+}
+
+li.menu-icon-previous_winners.wp-menu-open~li.toplevel_page_goat_database_settings>a {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.menu-icon-previous_winners.wp-menu-open~li.toplevel_page_goat_database_settings .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.menu-icon-previous_winners.wp-menu-open~li.toplevel_page_goat_database_settings .wp-submenu {
+    position: relative !important;
+    z-index: 3 !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    border: 0 none;
+    margin-top: 0;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+li.menu-icon-previous_winners.wp-menu-open~li.toplevel_page_goat_database_settings>a::after {
+    right: 0;
+    border: 8px solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    top: 9px;
+    z-index: 10000;
+    border-right-color: #000 !important;
+}
+
+.goat-modals-editor__modal {
+    position: relative;
+    background: rgba(0,0,0, .6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 0;
+    margin-top: 100px;
+}
+
+.goat-modals-editor__modal-body{
+    background: #000;
+    padding: 40px;
+    pointer-events: none;
+}
+
+.goat-modals-editor__input-fields {
+    padding: 20px;
+    border: 1px solid linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%);
+    margin: 0 auto;
+    max-width: 320px;
+    margin-top: 100px;
+}
+
+.goat-modals-editor__input-fields label{
+    display: block;
+}
+.goat-modals-editor__input-fields input {
+    display: block;
+    width: 100%;
+    border: 1px solid linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%);
+    border-radius: none;
+    margin-top: 10px;
+    /* margin-left: 10px; */
+}
+
+li.toplevel_page_acf-options-modals{
+    display: none;
+}
+
+li.toplevel_page_acf-options-modals.current~li.toplevel_page_goat_database_settings>a {
+    background: linear-gradient(90deg, #DEFF31 0%, #AFCA1F 100%) !important;
+    color: #000 !important;
+    font-weight: 500 !important;
+}
+
+li.toplevel_page_acf-options-modals.current~li.toplevel_page_goat_database_settings .wp-menu-image::before {
+    opacity: 1 !important;
+    color: #000 !important;
+}
+
+li.toplevel_page_acf-options-modals.current~li.toplevel_page_goat_database_settings .wp-submenu {
+    position: relative !important;
+    z-index: 3 !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    border: 0 none;
+    margin-top: 0;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+li.toplevel_page_acf-options-modals.current~li.toplevel_page_goat_database_settings>a::after {
+    right: 0;
+    border: 8px solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    top: 9px;
+    z-index: 10000;
+    border-right-color: #000 !important;
+}
