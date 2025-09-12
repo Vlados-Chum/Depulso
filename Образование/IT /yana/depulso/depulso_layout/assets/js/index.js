@@ -43,9 +43,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 });
 
-
-
-
 // SMOOTH SCROLL
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -92,8 +89,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   elements.forEach(el => observer.observe(el));
 });
-
-
 
 // СЧЕТЧИК, СРАБАТЫВАЮЩИЙ ПРИ ПОПАДАНИИ В ВИДИМУЮ ОБЛАСТЬ ЭКРАНА
 
