@@ -1,0 +1,63 @@
+// HEADER
+
+.header {
+   width: 100%;
+   position: absolute;
+   left: 0;
+   top: 0;
+   z-index: 2;
+   padding-block: 20px;
+
+	&__container {
+      width: 100%;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+	}
+
+	&__logo {
+      width: 200px;
+      img {
+         @extend %img;
+      }
+	}
+   
+   &__box {
+      transition: all 0.3s ease-in-out;
+      @media (max-width: 892px) {
+      position: fixed;
+      width: 100%;
+      min-height: 0;
+      top: 0;
+      left: 0;
+      background-color: rgba(16, 16, 17, 0.85);
+      overflow-y: auto;
+         .burger-open  & {
+            min-height: 100%;
+            padding-top: 120px;
+         }
+      }
+   }
+}
+
+.menu__list {
+   display: flex;
+   align-items: center;
+   @include adaptiveValue('gap', 80, 40);
+   li {
+      font-size: $menuFontSize;
+      font-family: $menuFontFamily;
+      transition: all 0.2s ease-in-out;
+      &:hover {
+         color: $neonColor;
+      }
+      @media (max-width: 892px) {
+      font-size: 28px;
+      }
+   }
+   @media (max-width: 892px) {
+      flex-direction: column;
+      height: 0;
+   }
+}

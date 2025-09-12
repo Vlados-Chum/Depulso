@@ -1,0 +1,57 @@
+.swiper-slide__img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.fb_b5 {
+  position: relative;
+}
+@media (min-width: 82.4375em) {
+  .fb_b5 {
+    padding-bottom: 7.5rem;
+  }
+}
+@media (min-width: 20em) and (max-width: 82.4375em) {
+  @supports (padding-bottom: clamp( 4.6875rem , 3.7865990991rem  +  4.5045045045vw , 7.5rem )) {
+    .fb_b5 {
+      padding-bottom: clamp( 4.6875rem , 3.7865990991rem  +  4.5045045045vw , 7.5rem );
+    }
+  }
+  @supports not (padding-bottom: clamp( 4.6875rem , 3.7865990991rem  +  4.5045045045vw , 7.5rem )) {
+    .fb_b5 {
+      padding-bottom: calc(4.6875rem + 2.8125 * (100vw - 20rem) / 62.4375);
+    }
+  }
+}
+@media (max-width: 20em) {
+  .fb_b5 {
+    padding-bottom: 4.6875rem;
+  }
+}
+
+.swiper-slide__img {
+  margin-bottom: 20px;
+}
+.swiper-slide__info {
+  text-align: center;
+}
+.swiper-slide__name {
+  font-family: "Orbitron";
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.5;
+  color: rgb(0, 240, 255);
+  text-transform: capitalize;
+}
+.swiper-slide__position {
+  font-family: "Inter";
+  line-height: 1.5;
+  text-transform: capitalize;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: rgb(0, 240, 255);
+}

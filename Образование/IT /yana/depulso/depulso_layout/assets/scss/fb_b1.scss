@@ -1,0 +1,58 @@
+@import "global/functions";
+@import "global/vars";
+
+.fb_b1 {
+	@include adaptiveValue('padding-top', 140, 80);
+	@include adaptiveValue('padding-bottom', 120, 75);
+
+	&__body {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		@include adaptiveValue('gap', 36, 24);
+	}
+
+	&__text-block {
+		display: flex;
+		@media (max-width: 768px) {
+			flex-wrap: wrap;
+		}
+	}
+
+	&__text-item {
+		width: 50%;
+		font-family: $textFontFamily;
+		line-height: 1.5;
+		@include adaptiveValue('padding-block', 20, 12);
+		@include adaptiveValue('padding-inline', 40, 24);
+		&:first-child {
+			text-align: right;
+			border-right: 1px solid gray;
+			@media (max-width: 768px) {
+				display: inline-flex;
+				flex-direction: row-reverse;
+				border-right: none;
+				text-align: left;
+			}
+		}
+		&:last-child {
+			text-align: left;
+		}
+		@media (max-width: 768px) {
+				width: 100%;
+			}
+	}
+
+	&__media-block {
+		display: flex;
+		width: 100%;
+		@include adaptiveValue('gap', 36, 24);
+		@media (max-width: 768px) {
+			flex-wrap: wrap;
+		}
+	}
+
+	&__media-item {
+		@extend %img;
+	}
+}
