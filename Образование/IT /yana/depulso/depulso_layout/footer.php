@@ -98,10 +98,10 @@
               <?php _e('&copy; 2025 PerfectDevSolutions  All rights reserved'); ?>
               </p>
               <div class="footer__static-pages">
-                <a href="#" class="footer__privacy">
+                <a href="https://depulso.perfectdevsolutions.com/privacy-policy/" class="footer__privacy">
                   privacy policy
                 </a>
-                <a href="#" class="footer__terms">
+                <a href="https://depulso.perfectdevsolutions.com/terms/" class="footer__terms">
                   terms
                 </a>
               </div>

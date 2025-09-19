@@ -23,7 +23,7 @@
 		width: 50%;
 		font-family: $textFontFamily;
 		line-height: 1.5;
-		@include adaptiveValue('padding-block', 20, 12);
+		padding-block: 20px;
 		@include adaptiveValue('padding-inline', 40, 24);
 		&:first-child {
 			text-align: right;
@@ -32,6 +32,7 @@
 				display: inline-flex;
 				flex-direction: row-reverse;
 				border-right: none;
+				border-bottom: 1px solid gray;
 				text-align: left;
 			}
 		}

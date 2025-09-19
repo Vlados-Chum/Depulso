@@ -131,6 +131,11 @@
 .wpcf7-form-control.wpcf7-submit:hover {
   background-color: rgb(169, 236, 240);
 }
+@media (max-width: 475px) {
+  .wpcf7-form-control.wpcf7-submit {
+    max-width: 100%;
+  }
+}
 
 .wpcf7 form.invalid .wpcf7-response-output, .wpcf7 form.unaccepted .wpcf7-response-output, .wpcf7 form.payment-required .wpcf7-response-output {
   margin: 0;

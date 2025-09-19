@@ -1,0 +1,28 @@
+@import "global/functions";
+@import "global/vars";
+
+.page-content__container {
+   padding-top: 140px;
+   font-family: $textFontFamily;
+
+   h1 {
+      font-size: 64px;
+      margin-bottom: 40px;
+      font-weight: $bold;
+   }
+
+   h2, h3 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      font-weight: $semiBold;
+   }
+
+   p {
+      margin-bottom: 14px;
+      line-height: 1.2;
+   }
+
+  .last {
+   margin-bottom: 30px;
+  }
+}

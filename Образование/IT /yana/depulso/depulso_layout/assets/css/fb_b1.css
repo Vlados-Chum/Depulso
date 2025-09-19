@@ -98,28 +98,7 @@
   width: 50%;
   font-family: "Inter";
   line-height: 1.5;
-}
-@media (min-width: 82.4375em) {
-  .fb_b1__text-item {
-    padding-block: 1.25rem;
-  }
-}
-@media (min-width: 20em) and (max-width: 82.4375em) {
-  @supports (padding-block: clamp( 0.75rem , 0.5898398398rem  +  0.8008008008vw , 1.25rem )) {
-    .fb_b1__text-item {
-      padding-block: clamp( 0.75rem , 0.5898398398rem  +  0.8008008008vw , 1.25rem );
-    }
-  }
-  @supports not (padding-block: clamp( 0.75rem , 0.5898398398rem  +  0.8008008008vw , 1.25rem )) {
-    .fb_b1__text-item {
-      padding-block: calc(0.75rem + 0.5 * (100vw - 20rem) / 62.4375);
-    }
-  }
-}
-@media (max-width: 20em) {
-  .fb_b1__text-item {
-    padding-block: 0.75rem;
-  }
+  padding-block: 20px;
 }
 @media (min-width: 82.4375em) {
   .fb_b1__text-item {
@@ -157,6 +136,7 @@
         -ms-flex-direction: row-reverse;
             flex-direction: row-reverse;
     border-right: none;
+    border-bottom: 1px solid gray;
     text-align: left;
   }
 }

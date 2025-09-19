@@ -1,0 +1,21 @@
+.page-content__container {
+  padding-top: 140px;
+  font-family: "Inter";
+}
+.page-content__container h1 {
+  font-size: 64px;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+.page-content__container h2, .page-content__container h3 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.page-content__container p {
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+.page-content__container .last {
+  margin-bottom: 30px;
+}

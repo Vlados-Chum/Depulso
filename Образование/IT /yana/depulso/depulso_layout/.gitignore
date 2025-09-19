@@ -12,6 +12,8 @@
 node_modules/
 tmp/
 dist/
+.vscode/
 
 # Конфигурации IDE
 .idea/
+
