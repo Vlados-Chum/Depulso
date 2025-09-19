@@ -1,1 +1,0 @@
-<?php theme_breadcrumbs() ?>
