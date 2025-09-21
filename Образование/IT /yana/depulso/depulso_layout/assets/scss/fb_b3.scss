@@ -1,0 +1,84 @@
+@import "global/functions";
+@import "global/vars";
+
+.fb_b3 {
+	@include adaptiveValue('padding-bottom', 120, 75);
+
+	&__body {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		@include adaptiveValue('gap', 36, 20);
+		@media (max-width: 768px) {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	.card {
+		padding: 20px;
+		border: 1px solid $neonColor;
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+
+		&__title {
+			position: relative;
+			font-family: $titleFontFamily;
+			font-weight: $medium;
+			font-size: 28px;
+			line-height: 1.5;
+			text-transform: capitalize;
+			margin-bottom: 12px;
+			&::before {
+				content: '';
+				position: absolute;
+				left: 0;
+				bottom: 8px;
+				width: 100%;
+				height: 2px;
+				font-weight: $semiBold;
+				background-color: $fontColor;
+			}
+			span {
+				text-transform: uppercase;
+				font-size: 23px;
+			}
+		}
+
+		&__text {
+			font-family: $textFontFamily;
+			line-height: 1.5;
+			margin-bottom: 20px;
+			flex-grow: 1;
+		}
+
+		&__link {
+			padding: 14px 24px 16px;
+			background-color: $neonColor;
+			font-family: $textFontFamily;
+			font-weight: $semiBold;
+			font-size: 18px;
+			line-height: 1.2;
+			color: rgba(20, 20, 20, 1);
+			border: 1px solid $backgroundColor;
+			border-radius: 8px;
+			transition: all 0.3s ease-in-out;
+			&:hover {
+				background-color: rgb(169, 236, 240);
+				color: $backgroundColor;
+				border: 1px solid $neonColor;
+			}
+		}
+
+		&__triangle {
+  			position: absolute;
+  			right: -15px;
+  			top: -7px;
+  			width: 40px;
+  			height: 25px;
+  			background-color: $backgroundColor; 
+  			border-bottom: 1px solid $neonColor;
+  			transform: rotate(45deg);
+		}
+	}
+}

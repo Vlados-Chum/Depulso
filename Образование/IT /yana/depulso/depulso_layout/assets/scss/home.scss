@@ -1,0 +1,19 @@
+.blog-posts {
+   padding-top: 120px;
+
+   &__container {
+
+   }
+
+   &__post {
+      margin-bottom: 40px;
+   }
+
+   .post {
+
+      &__title {
+         margin-bottom: 30px;
+         font-size: 24px;
+      }
+   }
+}
